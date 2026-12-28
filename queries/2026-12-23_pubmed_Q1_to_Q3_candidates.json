@@ -1,0 +1,1054 @@
+[
+  {
+    "pmid": "29946028",
+    "pmcid": "PMC6048470",
+    "doi": "10.1073/pnas.1801612115",
+    "year": "2018",
+    "pubdate": "2018 Jul 10",
+    "title": "Amyloid clearance defect in ApoE4 astrocytes is reversed by epigenetic correction of endosomal pH.",
+    "authors": "Prasad H; Rao R",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't",
+      "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29946028/",
+    "abstract": "Endosomes have emerged as a central hub and pathogenic driver of Alzheimer's disease (AD). The earliest brain cytopathology in neurodegeneration, occurring decades before amyloid plaques and cognitive decline, is an expansion in the size and number of endosomal compartments. The strongest genetic risk factor for sporadic AD is the \u03b54 allele of Apolipoprotein E (ApoE4). Previous studies have shown that ApoE4 potentiates presymptomatic endosomal dysfunction and defective endocytic clearance of amyloid beta (A\u03b2), although how these two pathways are linked at a cellular and mechanistic level has been unclear. Here, we show that aberrant endosomal acidification in ApoE4 astrocytes traps the low-density lipoprotein receptor-related protein (LRP1) within intracellular compartments, leading to loss of surface expression and A\u03b2 clearance. Pathological endosome acidification is caused by \u03b54 risk allele-selective down-regulation of the Na+/H+ exchanger isoform NHE6, which functions as a critical leak pathway for endosomal protons. In vivo, the NHE6 knockout (NHE6KO) mouse model showed elevated A\u03b2 in the brain, consistent with a causal effect. Increased nuclear translocation of histone deacetylase 4 (HDAC4) in ApoE4 astrocytes, compared with the nonpathogenic ApoE3 allele, suggested a mechanistic basis for transcriptional down-regulation of NHE6. HDAC inhibitors that restored NHE6 expression normalized ApoE4-specific defects in endosomal pH, LRP1 trafficking, and amyloid clearance. Thus, NHE6 is a downstream effector of ApoE4 and emerges as a promising therapeutic target in AD. These observations have prognostic implications for patients who have Christianson syndrome with loss of function mutations in NHE6 and exhibit prominent glial pathology and progressive hallmarks of neurodegeneration."
+  },
+  {
+    "pmid": "29567836",
+    "pmcid": "PMC5936830",
+    "doi": "10.1074/jbc.RA118.002025",
+    "year": "2018",
+    "pubdate": "2018 May 04",
+    "title": "Histone deacetylase-mediated regulation of endolysosomal pH.",
+    "authors": "Prasad H; Rao R",
+    "journal": "The Journal of biological chemistry",
+    "pubtype": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29567836/",
+    "abstract": "The pH of the endolysosomal system is tightly regulated by a balance of proton pump and leak mechanisms that are critical for storage, recycling, turnover, and signaling functions in the cell. Dysregulation of endolysosomal pH has been linked to aging, amyloidogenesis, synaptic dysfunction, and various neurodegenerative disorders, including Alzheimer's disease. Therefore, understanding the mechanisms that regulate luminal pH may be key to identifying new targets for managing these disorders. Meta-analysis of yeast microarray databases revealed that nutrient-limiting conditions inhibited the histone deacetylase (HDAC) Rpd3 and thereby up-regulated transcription of the endosomal Na+/H+ exchanger Nhx1, resulting in vacuolar alkalinization. Consistent with these findings, Rpd3 inhibition by the HDAC inhibitor and antifungal drug trichostatin A induced Nhx1 expression and vacuolar alkalinization. Bioinformatics analysis of Drosophila and mouse databases revealed that caloric control of the Nhx1 orthologs DmNHE3 and NHE6, respectively, is also mediated by HDACs. We show that NHE6 is a target of the transcription factor cAMP-response element-binding protein (CREB), a known regulator of cellular responses to low-nutrient conditions, providing a molecular mechanism for nutrient- and HDAC-dependent regulation of endosomal pH. Of note, pharmacological targeting of the CREB pathway to increase NHE6 expression helped regulate endosomal pH and correct defective clearance of amyloid A\u03b2 in an apoE4 astrocyte model of Alzheimer's disease. These observations from yeast, fly, mouse, and cell culture models point to an evolutionarily conserved mechanism for HDAC-mediated regulation of endosomal NHE expression. Our insights offer new therapeutic strategies for modulation of endolysosomal pH in fungal infection and human disease."
+  },
+  {
+    "pmid": "30375977",
+    "pmcid": "PMC6261251",
+    "doi": "10.7554/eLife.40048",
+    "year": "2018",
+    "pubdate": "2018 Oct 30",
+    "title": "Reversal of ApoE4-induced recycling block as a novel prevention approach for Alzheimer's disease.",
+    "authors": "Xian X; Pohlkamp T; Durakoglugil MS; Wong CH; Beck JK; Lane-Donovan C; Plattner F; Herz J",
+    "journal": "eLife",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1",
+      "Q2"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30375977/",
+    "abstract": "ApoE4 genotype is the most prevalent and also clinically most important risk factor for late-onset Alzheimer's disease (AD). Available evidence suggests that the root cause for this increased risk is a trafficking defect at the level of the early endosome. ApoE4 differs from the most common ApoE3 isoform by a single amino acid that increases its isoelectric point and promotes unfolding of ApoE4 upon endosomal vesicle acidification. We found that pharmacological and genetic inhibition of NHE6, the primary proton leak channel in the early endosome, in rodents completely reverses the ApoE4-induced recycling block of the ApoE receptor Apoer2/Lrp8 and the AMPA- and NMDA-type glutamate receptors that are regulated by, and co-endocytosed in a complex with, Apoer2. Moreover, NHE6 inhibition restores the Reelin-mediated modulation of excitatory synapses that is impaired by ApoE4. Our findings suggest a novel potential approach for the prevention of late-onset AD."
+  },
+  {
+    "pmid": "34617884",
+    "pmcid": "PMC8547963",
+    "doi": "10.7554/eLife.72034",
+    "year": "2021",
+    "pubdate": "2021 Oct 07",
+    "title": "NHE6 depletion corrects ApoE4-mediated synaptic impairments and reduces amyloid plaque load.",
+    "authors": "Pohlkamp T; Xian X; Wong CH; Durakoglugil MS; Werthmann GC; Saido TC; Evers BM; White CL; Connor J; Hammer RE; Herz J",
+    "journal": "eLife",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1",
+      "Q2"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34617884/",
+    "abstract": "Apolipoprotein E4 (ApoE4) is the most important and prevalent risk factor for late-onset Alzheimer's disease (AD). The isoelectric point of ApoE4 matches the pH of the early endosome (EE), causing its delayed dissociation from ApoE receptors and hence impaired endolysosomal trafficking, disruption of synaptic homeostasis, and reduced amyloid clearance. We have shown that enhancing endosomal acidification by inhibiting the EE-specific sodium-hydrogen exchanger 6 (NHE6) restores vesicular trafficking and normalizes synaptic homeostasis. Remarkably and unexpectedly, loss of NHE6 (encoded by the gene Slc9a6) in mice effectively suppressed amyloid deposition even in the absence of ApoE4, suggesting that accelerated acidification of EEs caused by the absence of NHE6 occludes the effect of ApoE on amyloid plaque formation. NHE6 suppression or inhibition may thus be a universal, ApoE-independent approach to prevent amyloid buildup in the brain. These findings suggest a novel therapeutic approach for the prevention of AD by which partial NHE6 inhibition reverses the ApoE4-induced endolysosomal trafficking defect and reduces plaque load."
+  },
+  {
+    "pmid": "40675218",
+    "pmcid": "PMC12357307",
+    "doi": "10.1016/j.jbc.2025.110479",
+    "year": "2025",
+    "pubdate": "2025 Aug",
+    "title": "Neuronal endolysosomal alterations induced by Apolipoprotein E4 emerge over time in primary neurons.",
+    "authors": "Nyberg E; Konings SC; Lindblom N; Israelsson B; Klementieva O; Martinsson I; Gouras GK",
+    "journal": "The Journal of biological chemistry",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40675218/",
+    "abstract": "Apolipoprotein E4 (ApoE4), the major genetic risk factor for Alzheimer's disease (AD), is vital for understanding cellular processes involved in AD pathogenesis. Evidence implicates endosomes as a central player in AD, where endosomal enlargement in neurons is among the earliest changes in AD. This enlargement was reported to be enhanced in APOE4 carriers. Cells internalize ApoE into endosomes for lipid delivery, and previous studies indicate that ApoE4 influences endosomes. However, the effect of ApoE4 on endosome function seems different depending on cell type, and our understanding of how ApoE4 influences endosomes in mature neurons, the cell type degenerating in AD, remains limited. We aimed to increase understanding of the impact ApoE4 has on endosomal dynamics in primary neurons and whether external triggers, such as time-in-culture/aging, synaptic activity, and cholesterol, influence these endosomal changes. We show that without external triggers, mature primary neurons from ApoE knockout (KO), ApoE3, and ApoE4 mice show no major differences in endosomal appearance and function and adapt similarly to increased synaptic activity. However, with prolonged time in culture, neurons with ApoE4 show reduced degradative ability, along with a decreased number of active lysosomal compartments. Moreover, when supplying aged cultures with cholesterol, ApoE4 neurons have a predisposition to accumulate cholesterol in the endolysosomal system. Taken together, we show that ApoE4 impacts endolysosome function in primary neurons, but that changes emerge only after prolonged time in culture. A better understanding of how ApoE4 impacts neurons could provide important insights into ApoE4-directed therapy for AD."
+  },
+  {
+    "pmid": "40845853",
+    "pmcid": "PMC12447338",
+    "doi": "10.1016/j.stemcr.2025.102607",
+    "year": "2025",
+    "pubdate": "2025 Sep 09",
+    "title": "ApoE4 disrupts intracellular trafficking and iron homeostasis in a reproducible iPSC-based model of human brain endothelial cells.",
+    "authors": "Bell L; Clerkin S; Rizalar S; Rizkallah A; Stokar-Regenscheit N; Spijkers XM; Wevers NR; Simonneau C; Augustin A; H\u00f6llbacher B; D'Abate L; Ficek-Pascual J; Schneider K; Von Tell D; Maurissen T; Zanini C; Zundel C; Golling S; Becker C; Odermatt A; Foo LC; Pigoni M; Villase\u00f1or R",
+    "journal": "Stem cell reports",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40845853/",
+    "abstract": "Transferrin receptor in brain endothelial cells can deliver therapeutic antibodies to the brain via transcytosis across the blood-brain barrier (BBB). Whether receptor transport remains intact in Alzheimer disease is still a major open question. Here, we investigated whether apolipoprotein E4 (ApoE4), the major genetic risk factor for Alzheimer disease, altered intracellular transport in human brain endothelial cells. To achieve this, we first developed a reproducible protocol for induced pluripotent stem cells based on a defined chemical cocktail and extracellular matrix support to differentiate brain endothelial cells (iCE-BECs). Multi-omics profiling and functional transport assays showed that iCE-BECs have a brain endothelial gene signature and recapitulate receptor-mediated transcytosis of a clinically validated Brainshuttle antibody against transferrin receptor. Engineered iCE-BECs homozygous for ApoE4 had impaired endosome maturation, increased transferrin receptor expression, and reduced cytoplasmic iron. Our data revealed that ApoE4 can impact intracellular transport and iron homeostasis at the BBB in a cell-autonomous manner."
+  },
+  {
+    "pmid": "29861287",
+    "pmcid": "PMC6023751",
+    "doi": "10.1016/j.neuron.2018.05.008",
+    "year": "2018",
+    "pubdate": "2018 Jun 27",
+    "title": "APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types.",
+    "authors": "Lin YT; Seo J; Gao F; Feldman HM; Wen HL; Penney J; Cam HP; Gjoneska E; Raja WK; Cheng J; Rueda R; Kritskiy O; Abdurrob F; Peng Z; Milo B; Yu CJ; Elmsaouri S; Dey D; Ko T; Yankner BA; Tsai LH",
+    "journal": "Neuron",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't",
+      "Video-Audio Media"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29861287/",
+    "abstract": "The apolipoprotein E4 (APOE4) variant is the single greatest genetic risk factor for sporadic Alzheimer's disease (sAD). However, the cell-type-specific functions of APOE4 in relation to AD pathology remain understudied. Here, we utilize CRISPR/Cas9 and induced pluripotent stem cells (iPSCs) to examine APOE4 effects on human brain cell types. Transcriptional profiling identified hundreds of differentially expressed genes in each cell type, with the most affected involving synaptic function (neurons), lipid metabolism (astrocytes), and immune response (microglia-like cells). APOE4 neurons exhibited increased synapse number and elevated A\u03b242 secretion relative to isogenic APOE3 cells while APOE4 astrocytes displayed impaired A\u03b2 uptake and cholesterol accumulation. Notably, APOE4 microglia-like cells exhibited altered morphologies, which correlated with reduced A\u03b2 phagocytosis. Consistently, converting APOE4 to APOE3 in brain cell types from sAD iPSCs was sufficient to attenuate multiple AD-related pathologies. Our study establishes a reference for human cell-type-specific changes associated with the APOE4 variant. VIDEO ABSTRACT."
+  },
+  {
+    "pmid": "29311783",
+    "pmcid": "PMC5733017",
+    "doi": "10.3389/fnins.2017.00702",
+    "year": "2017",
+    "pubdate": "2017",
+    "title": "The Endosomal-Lysosomal Pathway Is Dysregulated by APOE4 Expression in Vivo.",
+    "authors": "Nuriel T; Peng KY; Ashok A; Dillman AA; Figueroa HY; Apuzzo J; Ambat J; Levy E; Cookson MR; Mathews PM; Duff KE",
+    "journal": "Frontiers in neuroscience",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29311783/",
+    "abstract": "Possession of the \u03b54 allele of apolipoprotein E (APOE) is the major genetic risk factor for late-onset Alzheimer's disease (AD). Although numerous hypotheses have been proposed, the precise cause of this increased AD risk is not yet known. In order to gain a more comprehensive understanding of APOE4's role in AD, we performed RNA-sequencing on an AD-vulnerable vs. an AD-resistant brain region from aged APOE targeted replacement mice. This transcriptomics analysis revealed a significant enrichment of genes involved in endosomal-lysosomal processing, suggesting an APOE4-specific endosomal-lysosomal pathway dysregulation in the brains of APOE4 mice. Further analysis revealed clear differences in the morphology of endosomal-lysosomal compartments, including an age-dependent increase in the number and size of early endosomes in APOE4 mice. These findings directly link the APOE4 genotype to endosomal-lysosomal dysregulation in an in vivo, AD pathology-free setting, which may play a causative role in the increased incidence of AD among APOE4 carriers."
+  },
+  {
+    "pmid": "16298992",
+    "pmcid": "",
+    "doi": "10.1074/jbc.M506646200",
+    "year": "2006",
+    "pubdate": "2006 Feb 03",
+    "title": "Reactivity of apolipoprotein E4 and amyloid beta peptide: lysosomal stability and neurodegeneration.",
+    "authors": "Ji ZS; M\u00fcllendorff K; Cheng IH; Miranda RD; Huang Y; Mahley RW",
+    "journal": "The Journal of biological chemistry",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q3"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/16298992/",
+    "abstract": "We previously demonstrated that apolipoprotein E4 (apoE4) potentiates lysosomal leakage and apoptosis induced by amyloid beta (Abeta) peptide in cultured Neuro-2a cells and hypothesized that the low pH of lysosomes accentuates the conversion of apoE4 to a molten globule, inducing reactive intermediates capable of destabilizing cellular membranes. Here we report that neutralizing lysosomal pH with bafilomycin or NH4Cl abolished the apoE4 potentiation of Abeta-induced lysosomal leakage and apoptosis in Neuro-2a cells. Consistent with these results, apoE4 at acidic pH bound more avidly to phospholipid vesicles and disrupted them to a greater extent than at pH 7.4. Comparison of \"Arctic\" mutant Abeta, which forms multimers, and GM6 mutant Abeta, which remains primarily monomeric, showed that aggregation is essential for apoE4 to potentiate Abeta-induced lysosomal leakage and apoptosis. Both apoE4 and Abeta1-42 had to be internalized to exert these effects. Blocking the low density lipoprotein receptor-related protein with small interfering RNA abolished the enhanced effects of apoE4 and Abeta on lysosomes and apoptosis. In cultured Neuro-2a cells, Abeta1-42 increased lysosome formation to a greater extent in apoE3- or apoE4-transfected cells than in Neo-transfected cells, as shown by immunostaining for lysosome-associated membrane protein 1. Similarly, in transgenic mice expressing apoE and amyloid precursor protein, hippocampal neurons displayed increased numbers of lysosomes. Thus, apoE4 and Abeta1-42 may work in concert in neurons to increase lysosome formation while increasing the susceptibility of lysosomal membranes to disruption, release of lysosomal enzymes into the cytosol, and neuronal degeneration."
+  },
+  {
+    "pmid": "34982109",
+    "pmcid": "PMC8917355",
+    "doi": "10.1242/jcs.258687",
+    "year": "2022",
+    "pubdate": "2022 Jan 15",
+    "title": "Isoform-dependent lysosomal degradation and internalization of apolipoprotein E requires autophagy proteins.",
+    "authors": "Fote GM; Geller NR; Efstathiou NE; Hendricks N; Vavvas DG; Reidling JC; Thompson LM; Steffan JS",
+    "journal": "Journal of cell science",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34982109/",
+    "abstract": "The human apolipoprotein E4 isoform (APOE4) is the strongest genetic risk factor for late-onset Alzheimer's disease (AD), and lysosomal dysfunction has been implicated in AD pathogenesis. We found, by examining cells stably expressing each APOE isoform, that APOE4 increases lysosomal trafficking, accumulates in enlarged lysosomes and late endosomes, alters autophagic flux and the abundance of autophagy proteins and lipid droplets, and alters the proteomic contents of lysosomes following internalization. We investigated APOE-related lysosomal trafficking further in cell culture, and found that APOE from the post-Golgi compartment is degraded through autophagy. We found that this autophagic process requires the lysosomal membrane protein LAMP2 in immortalized neuron-like and hepatic cells, and in mouse brain tissue. Several macroautophagy-associated proteins were also required for autophagic degradation and internalization of APOE in hepatic cells. The dysregulated autophagic flux and lysosomal trafficking of APOE4 that we observed suggest a possible novel mechanism that might contribute to AD pathogenesis. This article has an associated First Person interview with the first author of the paper."
+  },
+  {
+    "pmid": "31641056",
+    "pmcid": "PMC6880458",
+    "doi": "10.1523/JNEUROSCI.1400-19.2019",
+    "year": "2019",
+    "pubdate": "2019 Nov 27",
+    "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+    "authors": "Rawat V; Wang S; Sima J; Bar R; Liraz O; Gundimeda U; Parekh T; Chan J; Johansson JO; Tang C; Chui HC; Harrington MG; Michaelson DM; Yassine HN",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31641056/",
+    "abstract": "The APOE \u03b54 allele is the strongest genetic risk factor for late-onset Alzheimer's disease (AD). ApoE protein aggregation plays a central role in AD pathology, including the accumulation of \u03b2-amyloid (A\u03b2). Lipid-poor ApoE4 protein is prone to aggregate and lipidating ApoE4 protects it from aggregation. The mechanisms regulating ApoE4 aggregation in vivo are surprisingly not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). ABCA1 recycling and degradation is regulated by ADP-ribosylation factor 6 (ARF6). We found that ApoE4 promoted greater expression of ARF6 compared with ApoE3, trapping ABCA1 in late-endosomes and impairing its recycling to the cell membrane. This was associated with lower ABCA1-mediated cholesterol efflux activity, a greater percentage of lipid-free ApoE particles, and lower A\u03b2 degradation capacity. Human CSF from APOE \u03b54/\u03b54 carriers showed a lower ability to induce ABCA1-mediated cholesterol efflux activity and greater percentage of aggregated ApoE protein compared with CSF from APOE \u03b53/\u03b53 carriers. Enhancing ABCA1 activity rescued impaired A\u03b2 degradation in ApoE4-treated cells and reduced both ApoE and ABCA1 aggregation in the hippocampus of male ApoE4-targeted replacement mice. Together, our data demonstrate that aggregated and lipid-poor ApoE4 increases ABCA1 aggregation and decreases ABCA1 cell membrane recycling. Enhancing ABCA1 activity to reduce ApoE and ABCA1 aggregation is a potential therapeutic strategy for the prevention of ApoE4 aggregation-driven pathology.SIGNIFICANCE STATEMENT ApoE protein plays a key role in the formation of amyloid plaques, a hallmark of Alzheimer's disease (AD). ApoE4 is more aggregated and hypolipidated compared with ApoE3, but whether enhancing ApoE lipidation in vivo can reverse ApoE aggregation is not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). In this study, we demonstrated that the greater propensity of lipid-poor ApoE4 to aggregate decreased ABCA1 membrane recycling and its ability to lipidate ApoE. Importantly, enhancing ABCA1 activity to lipidate ApoE reduced ApoE and ABCA1 aggregation. This work provides critical insights into the interactions among ABCA1, ApoE lipidation and aggregation, and underscores the promise of stabilizing ABCA1 activity to prevent ApoE-driven aggregation pathology."
+  },
+  {
+    "pmid": "38217595",
+    "pmcid": "PMC10894586",
+    "doi": "10.3233/JAD-230514",
+    "year": "2024",
+    "pubdate": "2024",
+    "title": "The Role of Impaired Receptor Trafficking in Mediating the Pathological Effects of APOE4 in Alzheimer's Disease.",
+    "authors": "Safieh M; Liraz O; Ovadia M; Michaelson D",
+    "journal": "Journal of Alzheimer's disease : JAD",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38217595/",
+    "abstract": "BACKGROUND: Apolipoprotein E4 (APOE4) is the most prevalent genetic risk factor of Alzheimer's disease. Several studies suggest that APOE4 binding to its receptors is associated with their internalization and accumulation in intracellular compartments. Importantly, this phenomenon also occurs with other, non-ApoE receptors. Based on these observations, we hypothesized that APOE4 pathological effects are mediated by impairment in the life cycle of distinct receptors (APOER2, LRP1, IR, VEGFR).\nOBJECTIVE: To examine the effects of APOE genotype on receptors protein levels and compartmentalization.\nMETHODS: Primary mouse neurons were prepared from APOE3 or APOE4 targeted replacement mice, or APOE-KO mice. Specific receptors protein levels were evaluated in these neurons, utilizing immunofluorescent staining. Additionally, surface membrane protein levels of those receptors were assessed by cell surface biotinylation assay and ELISA. Receptors' colocalization with intracellular compartments was assessed by double staining and confocal microscopy, followed by colocalization analysis. Finally, LRP1 or APOER2 were knocked-down with CRISPR/Cas9 system to examine their role in mediating APOE4 effects on the receptors.\nRESULTS: Our results revealed lower receptors' levels in APOE4, specifically on the membrane surface. Additionally, APOE4 affects the compartmentation of these receptors in two patterns: the first was observed with LRP1 and was associated with decreased receptor levels in numerous intracellular compartments. The second was obtained with the other receptors and was associated with their accumulation in early endosomes and their decrease in the late endosomes.\nCONCLUSIONS: These results provide a unifying mechanism, in which APOE4 drives the down regulation of various receptors, which plays important roles in distinct APOE4 related pathological processes."
+  },
+  {
+    "pmid": "28957663",
+    "pmcid": "PMC5621659",
+    "doi": "10.1016/j.neuron.2017.09.003",
+    "year": "2017",
+    "pubdate": "2017 Sep 27",
+    "title": "Apolipoprotein E4 Impairs Neuronal Insulin Signaling by Trapping Insulin Receptor in the Endosomes.",
+    "authors": "Zhao N; Liu CC; Van Ingelgom AJ; Martens YA; Linares C; Knight JA; Painter MM; Sullivan PM; Bu G",
+    "journal": "Neuron",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28957663/",
+    "abstract": "Diabetes and impaired brain insulin signaling are linked to the pathogenesis of Alzheimer's disease (AD). The association between diabetes and AD-associated amyloid pathology is stronger among carriers of the apolipoprotein E (APOE) \u03b54 gene allele, the strongest genetic risk factor for late-onset AD. Here we report that apoE4 impairs neuronal insulin signaling in human apoE-targeted replacement (TR) mice in an age-dependent manner. High-fat diet (HFD) accelerates these effects in apoE4-TR mice at middle age. In primary neurons, apoE4 interacts with insulin receptor and impairs its trafficking by trapping it in the endosomes, leading to impaired insulin signaling and insulin-stimulated mitochondrial respiration and glycolysis. In aging brains, the increased apoE4 aggregation and compromised endosomal function further exacerbate the inhibitory effects of apoE4 on insulin signaling and related functions. Together, our study provides novel mechanistic insights into the pathogenic mechanisms of apoE4 and insulin resistance in AD."
+  },
+  {
+    "pmid": "23132858",
+    "pmcid": "PMC3531774",
+    "doi": "10.1074/jbc.M112.420224",
+    "year": "2012",
+    "pubdate": "2012 Dec 28",
+    "title": "Differential regulation of amyloid-\u03b2 endocytic trafficking and lysosomal degradation by apolipoprotein E isoforms.",
+    "authors": "Li J; Kanekiyo T; Shinohara M; Zhang Y; LaDu MJ; Xu H; Bu G",
+    "journal": "The Journal of biological chemistry",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/23132858/",
+    "abstract": "Aggregation of amyloid-\u03b2 (A\u03b2) peptides leads to synaptic disruption and neurodegeneration in Alzheimer disease (AD). A major A\u03b2 clearance pathway in the brain is cellular uptake and degradation. However, how A\u03b2 traffics through the endocytic pathway and how AD risk factors regulate this event is unclear. Here we show that the majority of endocytosed A\u03b2 in neurons traffics through early and late endosomes to the lysosomes for degradation. Overexpression of Rab5 or Rab7, small GTPases that function in vesicle fusion for early and late endosomes, respectively, significantly accelerates A\u03b2 endocytic trafficking to the lysosomes. We also found that a portion of endocytosed A\u03b2 traffics through Rab11-positive recycling vesicles. A blockage of this A\u03b2 recycling pathway with a constitutively active Rab11 mutant significantly accelerates cellular A\u03b2 accumulation. Inhibition of lysosomal enzymes results in A\u03b2 accumulation and aggregation. Importantly, apolipoprotein E (apoE) accelerates neuronal A\u03b2 uptake, lysosomal trafficking, and degradation in an isoform-dependent manner with apoE3 more efficiently facilitating A\u03b2 trafficking and degradation than apoE4, a risk factor for AD. Taken together, our results demonstrate that A\u03b2 endocytic trafficking to lysosomes for degradation is a major A\u03b2 clearance pathway that is differentially regulated by apoE isoforms. A disturbance of this pathway can lead to accumulation and aggregation of cellular A\u03b2 capable of causing neurotoxicity and seeding amyloid."
+  },
+  {
+    "pmid": "37290814",
+    "pmcid": "PMC10250689",
+    "doi": "10.26508/lsa.202201887",
+    "year": "2023",
+    "pubdate": "2023 Aug",
+    "title": "Apolipoprotein E intersects with amyloid-\u03b2 within neurons.",
+    "authors": "Konings SC; Nyberg E; Martinsson I; Torres-Garcia L; Klementieva O; Guimas Almeida C; Gouras GK",
+    "journal": "Life science alliance",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37290814/",
+    "abstract": "Apolipoprotein E4 (ApoE4) is the most important genetic risk factor for Alzheimer's disease (AD). Among the earliest changes in AD is endosomal enlargement in neurons, which was reported as enhanced in ApoE4 carriers. ApoE is thought to be internalized into endosomes of neurons, whereas \u03b2-amyloid (A\u03b2) accumulates within neuronal endosomes early in AD. However, it remains unknown whether ApoE and A\u03b2 intersect intracellularly. We show that internalized astrocytic ApoE localizes mostly to lysosomes in neuroblastoma cells and astrocytes, whereas in neurons, it preferentially localizes to endosomes-autophagosomes of neurites. In AD transgenic neurons, astrocyte-derived ApoE intersects intracellularly with amyloid precursor protein/A\u03b2. Moreover, ApoE4 increases the levels of endogenous and internalized A\u03b242 in neurons. Taken together, we demonstrate differential localization of ApoE in neurons, astrocytes, and neuron-like cells, and show that internalized ApoE intersects with amyloid precursor protein/A\u03b2 in neurons, which may be of considerable relevance to AD."
+  },
+  {
+    "pmid": "43026723",
+    "pmcid": "PMC13792340",
+    "doi": "10.1093/glycob/cwag109",
+    "year": "2026",
+    "pubdate": "2026 Nov 05",
+    "title": "Apolipoprotein E4 (ApoE4) causes disruption of glypican-1 recycling and processing in ApoE4/4 fibroblasts and induced neurons.",
+    "authors": "Cheng F; Fransson L\u00c5; Mani K",
+    "journal": "Glycobiology",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43026723/",
+    "abstract": "The apolipoprotein E4 (ApoE4) isoform confers increased risk of developing Alzheimer's disease. ApoE2 and ApoE3 can be S-nitrosylated (Cys-SNO), but not ApoE4. The recycling heparan sulfate (HS) proteoglycan glypican-1 (GPC1) can also carry SNO and release HS by a Cu/NO dependent cleavage. ApoE3/3 and ApoE4/4 fibroblasts and the respective induced neurons (-iN) were exposed to inhibitors of NO-synthases (NOS), to NO donor or ascorbate and examined by immunofluorescence microscopy. Exposure to NO donor increased co-localization between ApoE3-SNO and GPC1 in ApoE3/3 fibroblasts. Co-localization between ApoE3 and GPC1 diminished when cNOS/NOS3 was inhibited in ApoE3/3 fibroblasts. Exposure to NO donor or ascorbate indicated almost fully utilized capacity to release HS from GPC1. When nNOS/NOS1 and iNOS/NOS2 were inhibited in ApoE3/3-iN, release of HS decreased, and exposure to ascorbate again showed that the capacity to release HS was almost fully utilized. In ApoE4/4 fibroblasts endosome transport was retarded and HS and GPC1-SNO accumulated in late endosomes. Inhibition of cNOS/NOS3 in ApoE4/4 fibroblasts had no effect on HS release but inhibition of iNOS/NOS2 had a substantial effect. Exposure to NO donor or ascorbate revealed unutilized capacity to release HS from GPC1. In ApoE4/4-iN, nNOS/NOS1 and iNOS/NOS2 were major producers of NO. Inhibition of nNOS/NOS1 and iNOS/NOS2 in ApoE4/4-iN again showed unutilized capacity to release HS. We propose that expression of ApoE4, which retards endosome trafficking, but also activates iNOS/NOS2, results in accumulation of GPC1-SNO and slow exit of HS from endosomes which can be restored by ascorbate."
+  },
+  {
+    "pmid": "37594184",
+    "pmcid": "PMC10497817",
+    "doi": "10.1111/acel.13932",
+    "year": "2023",
+    "pubdate": "2023 Sep",
+    "title": "ApoE4 exacerbates the senescence of hippocampal neurons and spatial cognitive impairment by downregulating acetyl-CoA level.",
+    "authors": "Lv S; Zhang Y; Lin Y; Fang W; Wang Y; Li Z; Lin A; Dai X; Ye Q; Zhang J; Chen X",
+    "journal": "Aging cell",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37594184/",
+    "abstract": "Although aging and apolipoprotein E (APOE) \u03b54 allele have been documented as two major risk factors for late-onset Alzheimer's disease (LOAD), their interaction and potential underlying mechanisms remain unelucidated. Using humanized ApoE4- and ApoE3- target replacement mice, we found the accumulation of senescent neurons and the activation of mTOR and endosome-lysosome-autophagy (ELA) system in the hippocampus of aged ApoE4 mice. Further analyses revealed that ApoE4 aggravated the profile change of hippocampal transcription and metabolism in an age-dependent manner, accompanying with an disruption of metabolism, which is presented with the downregulating activity of citrate synthase, the level of ATP and, most importantly, the level of acetyl coenzyme A (Ac-CoA); GTA supplement, an Ac-CoA substrate, reversed the senescent characteristics, decreased the activation of mTOR and ELA system, and enhanced the synaptic structure and increasing level of pre-/post-synaptic plasticity-related protein, leading to cognitive improvement in aged ApoE4 mice. These data suggest that ApoE4 exacerbates neuronal senescence due to a deficiency of acetyl-CoA, which can be ameliorated by GTA supplement. The findings provide novel insights into the potential therapeutic value of GTA supplement for the cognitive improvement in aged APOE4 carriers."
+  },
+  {
+    "pmid": "11912196",
+    "pmcid": "",
+    "doi": "10.1074/jbc.M112109200",
+    "year": "2002",
+    "pubdate": "2002 Jun 14",
+    "title": "Apolipoprotein E4 potentiates amyloid beta peptide-induced lysosomal leakage and apoptosis in neuronal cells.",
+    "authors": "Ji ZS; Miranda RD; Newhouse YM; Weisgraber KH; Huang Y; Mahley RW",
+    "journal": "The Journal of biological chemistry",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/11912196/",
+    "abstract": "We assessed the isoform-specific effects of apolipoprotein (apo) E on the response of Neuro-2a cells to the amyloid beta peptide (Abeta1-42). As determined by the intracellular staining pattern and the release of beta-hexosaminidase into the cytosol, apoE4-transfected cells treated with aggregated Abeta1-42 showed a greater tendency toward lysosomal leakage than neo- or apoE3-transfected cells. Abeta1-42 caused significantly greater cell death and more than 2-fold greater DNA fragmentation in apoE4-secreting than in apoE3-secreting or control cells. H2O2 or staurosporine enhanced cell death and apoptosis in apoE4-transfected cells but not in apoE3-transfected cells. A caspase-9 inhibitor abolished the potentiation of Abeta1-42-induced apoptosis by apoE4. Similar results were obtained with conditioned medium from cells secreting apoE3 or apoE4. Cells preincubated for 4 h with a source of apoE3 or apoE4, followed by removal of apoE from the medium and from the cell surface, still exhibited the isoform-specific response to Abeta1-42, indicating that the potentiation of apoptosis required intracellular apoE, presumably in the endosomes or lysosomes. Studies of phospholipid (dimyristoylphosphatidylcholine) bilayer vesicles encapsulating 5-(and-6)-carboxyfluorescein dye showed that apoE4 remodeled and disrupted the phospholipid vesicles to a greater extent than apoE3 or apoE2. In response to Abeta1-42, vesicles containing apoE4 were disrupted to a greater extent than those containing apoE3. These findings are consistent with apoE4 forming a reactive molecular intermediate that avidly binds phospholipid and may insert into the lysosomal membrane, destabilizing it and causing lysosomal leakage and apoptosis in response to Abeta1-42."
+  },
+  {
+    "pmid": "32737755",
+    "pmcid": "PMC7614123",
+    "doi": "10.1007/112_2020_25",
+    "year": "2023",
+    "pubdate": "2023",
+    "title": "Endosomal Acid-Base Homeostasis in Neurodegenerative Diseases.",
+    "authors": "Prasad H; Rao R",
+    "journal": "Reviews of physiology, biochemistry and pharmacology",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32737755/",
+    "abstract": "Neurodegenerative disorders are debilitating and largely untreatable conditions that pose a significant burden to affected individuals and caregivers. Overwhelming evidence supports a crucial preclinical role for endosomal dysfunction as an upstream pathogenic hub and driver in Alzheimer's disease (AD) and related neurodegenerative disorders. We present recent advances on the role of endosomal acid-base homeostasis in neurodegeneration and discuss evidence for converging mechanisms. The strongest genetic risk factor in sporadic AD is the \u03b54 allele of Apolipoprotein E (ApoE4), which potentiates pre-symptomatic endosomal dysfunction and prominent amyloid beta (A\u03b2) pathology, although how these pathways are linked mechanistically has remained unclear. There is emerging evidence that the Christianson syndrome protein NHE6 is a prominent ApoE4 effector linking endosomal function to A\u03b2 pathologies. By functioning as a dominant leak pathway for protons, the Na+/H+ exchanger activity of NHE6 limits endosomal acidification and regulates \u03b2-secretase (BACE)-mediated A\u03b2 production and LRP1 receptor-mediated A\u03b2 clearance. Pathological endosomal acidification may impact both A\u03b2 generation and clearance mechanisms and emerges as a promising therapeutic target in AD. We also offer our perspective on the complex role of endosomal acid-base homeostasis in the pathogenesis of neurodegeneration and its therapeutic implications for neuronal rescue and repair strategies."
+  },
+  {
+    "pmid": "35510513",
+    "pmcid": "PMC9796338",
+    "doi": "10.1111/ejn.15685",
+    "year": "2022",
+    "pubdate": "2022 Nov",
+    "title": "A multi-hit hypothesis for an APOE4-dependent pathophysiological state.",
+    "authors": "Steele OG; Stuart AC; Minkley L; Shaw K; Bonnar O; Anderle S; Penn AC; Rusted J; Serpell L; Hall C; King S",
+    "journal": "The European journal of neuroscience",
+    "pubtype": [
+      "Review",
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35510513/",
+    "abstract": "The APOE gene encoding the Apolipoprotein E protein is the single most significant genetic risk factor for late-onset Alzheimer's disease. The APOE4 genotype confers a significantly increased risk relative to the other two common genotypes APOE3 and APOE2. Intriguingly, APOE4 has been associated with neuropathological and cognitive deficits in the absence of Alzheimer's disease-related amyloid or tau pathology. Here, we review the extensive literature surrounding the impact of APOE genotype on central nervous system dysfunction, focussing on preclinical model systems and comparison of APOE3 and APOE4, given the low global prevalence of APOE2. A multi-hit hypothesis is proposed to explain how APOE4 shifts cerebral physiology towards pathophysiology through interconnected hits. These hits include the following: neurodegeneration, neurovascular dysfunction, neuroinflammation, oxidative stress, endosomal trafficking impairments, lipid and cellular metabolism disruption, impaired calcium homeostasis and altered transcriptional regulation. The hits, individually and in combination, leave the APOE4 brain in a vulnerable state where further cumulative insults will exacerbate degeneration and lead to cognitive deficits in the absence of Alzheimer's disease pathology and also a state in which such pathology may more easily take hold. We conclude that current evidence supports an APOE4 multi-hit hypothesis, which contributes to an APOE4 pathophysiological state. We highlight key areas where further study is required to elucidate the complex interplay between these individual mechanisms and downstream consequences, helping to frame the current landscape of existing APOE-centric literature."
+  },
+  {
+    "pmid": "33550528",
+    "pmcid": "",
+    "doi": "10.1007/s12017-021-08644-4",
+    "year": "2021",
+    "pubdate": "2021 Mar",
+    "title": "Defective Lysosomal Lipid Catabolism as a Common Pathogenic Mechanism for Dementia.",
+    "authors": "Lee JY; Marian OC; Don AS",
+    "journal": "Neuromolecular medicine",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33550528/",
+    "abstract": "Dementia poses an ever-growing burden to health care and social services as life expectancies have grown across the world and populations age. The most common forms of dementia are Alzheimer's disease (AD), vascular dementia, frontotemporal dementia (FTD), and Lewy body dementia, which includes Parkinson's disease (PD) dementia and dementia with Lewy bodies (DLB). Genomic studies over the past 3 decades have identified variants in genes regulating lipid transporters and endosomal processes as major risk determinants for AD, with the most significant being inheritance of the \u03b54 allele of the APOE gene, encoding apolipoprotein E. A recent surge in research on lipid handling and metabolism in glia and neurons has established defective lipid clearance from endolysosomes as a central driver of AD pathogenesis. The most prevalent genetic risk factors for DLB are the APOE \u03b54 allele, and heterozygous loss of function mutations in the GBA gene, encoding the lysosomal catabolic enzyme glucocerebrosidase; whilst heterozygous mutations in the GRN gene, required for lysosomal catabolism of sphingolipids, are responsible for a significant proportion of FTD cases. Homozygous mutations in the GBA or GRN genes produce the lysosomal storage diseases Gaucher disease and neuronal ceroid lipofuscinosis. Research from mouse and cell culture models, and neuropathological evidence from lysosomal storage diseases, has established that impaired cholesterol or sphingolipid catabolism is sufficient to produce the pathological hallmarks of dementia, indicating that defective lipid catabolism is a common mechanism in the etiology of dementia."
+  },
+  {
+    "pmid": "15639316",
+    "pmcid": "",
+    "doi": "10.1016/j.neurobiolaging.2004.09.018",
+    "year": "2005",
+    "pubdate": "2005 Mar",
+    "title": "Endosome function and dysfunction in Alzheimer's disease and other neurodegenerative diseases.",
+    "authors": "Nixon RA",
+    "journal": "Neurobiology of aging",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Research Support, U.S. Gov't, P.H.S.",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15639316/",
+    "abstract": "Endocytosis is universally important in cell function. In the brain, the roles of endosomes are relatively more complex due to the unique polar morphology of neurons and specialized needs for inter-cellular communication. New evidence shows that endosome function is altered in a surprising range of neurodegenerative disorders, including in several inherited neurologic disorders where the causative mutations occur in genes that regulate endosome function. In Alzheimer's disease (AD), endosome abnormalities are among the earliest neuropathologic features to develop and have now been closely linked to genetic risk factors for AD, including APP triplication in Trisomy 21 (Down syndrome, DS) and ApoE4 genotype in sporadic AD. Recent findings on endosome regulation and developmental and late-onset neurodegenerative disease disorders are beginning to reveal how endocytic pathway impairment may lead to neuronal dysfunction and cell death in these disorders and may also promote amyloidogenesis in AD."
+  },
+  {
+    "pmid": "38306054",
+    "pmcid": "",
+    "doi": "10.3233/JAD-230658",
+    "year": "2024",
+    "pubdate": "2024",
+    "title": "The Contributions of the Endolysosomal Compartment and Autophagy to APOE\u025b4 Allele-Mediated Increase in Alzheimer's Disease Risk.",
+    "authors": "Asiamah EA; Feng B; Guo R; Yaxing X; Du X; Liu X; Zhang J; Cui H; Ma J",
+    "journal": "Journal of Alzheimer's disease : JAD",
+    "pubtype": [
+      "Journal Article",
+      "Review",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38306054/",
+    "abstract": "Apolipoprotein E4 (APOE4), although yet-to-be fully understood, increases the risk and lowers the age of onset of Alzheimer's disease (AD), which is the major cause of dementia among elderly individuals. The endosome-lysosome and autophagy pathways, which are necessary for homeostasis in both neurons and glia, are dysregulated even in early AD. Nonetheless, the contributory roles of these pathways to developing AD-related pathologies in APOE4 individuals and models are unclear. Therefore, this review summarizes the dysregulations in the endosome-lysosome and autophagy pathways in APOE4 individuals and non-human models, and how these anomalies contribute to developing AD-relevant pathologies. The available literature suggests that APOE4 causes endosomal enlargement, increases endosomal acidification, impairs endosomal recycling, and downregulates exosome production. APOE4 impairs autophagy initiation and inhibits basal autophagy and autophagy flux. APOE4 promotes lysosome formation and trafficking and causes ApoE to accumulate in lysosomes. APOE4-mediated changes in the endosome, autophagosome and lysosome could promote AD-related features including A\u03b2 accumulation, tau hyperphosphorylation, glial dysfunction, lipid dyshomeostasis, and synaptic defects. ApoE4 protein could mediate APOE4-mediated endosome-lysosome-autophagy changes. ApoE4 impairs vesicle recycling and endosome trafficking, impairs the synthesis of autophagy genes, resists being dissociated from its receptors and degradation, and forms a stable folding intermediate that could disrupt lysosome structure. Drugs such as molecular correctors that target ApoE4 molecular structure and enhance autophagy may ameliorate the endosome-lysosome-autophagy-mediated increase in AD risk in APOE4 individuals."
+  },
+  {
+    "pmid": "34068576",
+    "pmcid": "PMC8126166",
+    "doi": "10.3390/ijms22095030",
+    "year": "2021",
+    "pubdate": "2021 May 10",
+    "title": "Differences in Recycling of Apolipoprotein E3 and E4-LDL Receptor Complexes-A Mechanistic Hypothesis.",
+    "authors": "Kim M; Bezprozvanny I",
+    "journal": "International journal of molecular sciences",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34068576/",
+    "abstract": "Apolipoprotein E (ApoE) is a protein that plays an important role in the transport of fatty acids and cholesterol and in cellular signaling. On the surface of the cells, ApoE lipoparticles bind to low density lipoprotein receptors (LDLR) that mediate the uptake of the lipids and downstream signaling events. There are three alleles of the human ApoE gene. Presence of ApoE4 allele is a major risk factor for developing Alzheimer's disease (AD) and other disorders late in life, but the mechanisms responsible for biological differences between different ApoE isoforms are not well understood. We here propose that the differences between ApoE isoforms can be explained by differences in the pH-dependence of the association between ApoE3 and ApoE4 isoforms and LDL-A repeats of LDLR. As a result, the following endocytosis ApoE3-associated LDLRs are recycled back to the plasma membrane but ApoE4-containing LDLR complexes are trapped in late endosomes and targeted for degradation. The proposed mechanism is predicted to lead to a reduction in steady-state surface levels of LDLRs and impaired cellular signaling in ApoE4-expressing cells. We hope that this proposal will stimulate experimental research in this direction that allows the testing of our hypothesis."
+  },
+  {
+    "pmid": "29704008",
+    "pmcid": "PMC11105284",
+    "doi": "10.1007/s00018-018-2825-9",
+    "year": "2018",
+    "pubdate": "2018 Jul",
+    "title": "Impact of late-onset Alzheimer's genetic risk factors on beta-amyloid endocytic production.",
+    "authors": "Guimas Almeida C; Sadat Mirfakhar F; Perdig\u00e3o C; Burrinha T",
+    "journal": "Cellular and molecular life sciences : CMLS",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29704008/",
+    "abstract": "The increased production of the 42 aminoacids long beta-amyloid (A\u03b242) peptide has been established as a causal mechanism of the familial early onset Alzheimer's disease (AD). In contrast, the causal mechanisms of the late-onset AD (LOAD), that affects most AD patients, remain to be established. Indeed, A\u03b242 accumulation has been detected more than 30\u00a0years before diagnosis. Thus, the mechanisms that control A\u03b2 accumulation in LOAD likely go awry long before pathogenesis becomes detectable. Early on, APOE4 was identified as the biggest genetic risk factor for LOAD. However, since APOE4 is not present in all LOAD patients, genome-wide association studies of thousands of LOAD patients were undertaken to identify other genetic variants that could explain the development of LOAD. PICALM, BIN1, CD2AP, SORL1, and PLD3 are now with APOE4 among the identified genes at highest risk in LOAD that have been implicated in A\u03b242 production. Recent evidence indicates that the regulation of the endocytic trafficking of the amyloid precursor protein (APP) and/or its secretases to and from sorting endosomes is determinant for A\u03b242 production. Thus, here, we will review the described mechanisms, whereby these genetic risk factors can contribute to the enhanced endocytic production of A\u03b242. Dissecting causal LOAD mechanisms of A\u03b242 accumulation, underlying the contribution of each genetic risk factor, will be required to identify therapeutic targets for novel personalized preventive strategies."
+  },
+  {
+    "pmid": "28663518",
+    "pmcid": "PMC6137496",
+    "doi": "10.1096/fj.201700359",
+    "year": "2017",
+    "pubdate": "2017 Jul",
+    "title": "Amyloid precursor protein and endosomal-lysosomal dysfunction in Alzheimer's disease: inseparable partners in a multifactorial disease.",
+    "authors": "Nixon RA",
+    "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+    "pubtype": [
+      "Journal Article",
+      "Review",
+      "Research Support, N.I.H., Extramural"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28663518/",
+    "abstract": "Abnormalities of the endosomal-lysosomal network (ELN) are a signature feature of Alzheimer's disease (AD). These include the earliest known cytopathology that is specific to AD and that affects endosomes and induces the progressive failure of lysosomes, each of which are directly linked by distinct mechanisms to neurodegeneration. The origins of ELN dysfunction and \u03b2-amyloidogenesis closely overlap, which reflects their common genetic basis, the established early involvement of endosomes and lysosomes in amyloid precursor protein (APP) processing and clearance, and the pathologic effect of certain APP metabolites on ELN functions. Genes that promote \u03b2-amyloidogenesis in AD (APP, PSEN1/2, and APOE4) have primary effects on ELN function. The importance of primary ELN dysfunction to pathogenesis is underscored by the mutations in more than 35 ELN-related genes that, thus far, are known to cause familial neurodegenerative diseases even though different pathogenic proteins may be involved. In this article, I discuss growing evidence that implicates AD gene-driven ELN disruptions as not only the antecedent pathobiology that underlies \u03b2-amyloidogenesis but also as the essential partner with APP and its metabolites that drive the development of AD, including tauopathy, synaptic dysfunction, and neurodegeneration. The striking amelioration of diverse deficits in animal AD models by remediating ELN dysfunction further supports a need to integrate APP and ELN relationships, including the role of amyloid-\u03b2, into a broader conceptual framework of how AD arises, progresses, and may be effectively therapeutically targeted.-Nixon, R. A. Amyloid precursor protein and endosomal-lysosomal dysfunction in Alzheimer's disease: inseparable partners in a multifactorial disease."
+  },
+  {
+    "pmid": "42831701",
+    "pmcid": "",
+    "doi": "10.1111/febs.70759",
+    "year": "2026",
+    "pubdate": "2026 Oct 05",
+    "title": "Emerging therapeutic strategies to target APOE4 in Alzheimer's disease.",
+    "authors": "Jiang WI; Wang B; Ma DK",
+    "journal": "The FEBS journal",
+    "pubtype": [
+      "Journal Article",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1",
+      "Q2"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42831701/",
+    "abstract": "The apolipoprotein E \u03b54 (APOE4) allele is the strongest common genetic risk factor for late-onset Alzheimer's disease. However, its incomplete penetrance supports the view that it acts as a modifiable systems-level perturbation of brain homeostasis rather than a deterministic driver. Increasing evidence further positions APOE4 protein within interconnected lipid metabolic pathways, with converging genetic, epidemiological, and translational studies implicating disrupted cholesterol transport, lipoprotein metabolism, and lipid oxidation as upstream mechanisms that promote neurodegeneration. Here, we synthesize currently developing therapeutic strategies targeting APOE4 across domains: small molecules, endogenous protectors, emerging biologics, and systemic lipid modulators. Small molecules include structural correctors and natural compounds, while endogenous protection arises from APOE2, the APOE3-Christchurch variant, and modifiers such as CASP7, KLOTHO, the VHL-HIF axis, fibronectin, and NHE6-mediated endosomal regulation. Biologic platforms enable allele-selective and pathway-specific interventions via siRNA, antisense oligonucleotides, and antibodies targeting pathological APOE conformers. In parallel, cholesteryl ester transfer protein (CETP) inhibition has emerged as a systems-level strategy that restores lipid and redox homeostasis, with early clinical evidence showing reductions in neurodegenerative biomarkers, particularly in APOE4 carriers. These advances support an integrative therapeutic framework to restore brain lipid homeostasis, stress resilience and neural-vascular coupling, positioning APOE4 as a modifiable node within a preventable lipid-vascular-neurodegenerative axis."
+  },
+  {
+    "pmid": "28057414",
+    "pmcid": "PMC5366078",
+    "doi": "10.1016/j.tem.2016.12.001",
+    "year": "2017",
+    "pubdate": "2017 Apr",
+    "title": "ApoE, ApoE Receptors, and the Synapse in Alzheimer's Disease.",
+    "authors": "Lane-Donovan C; Herz J",
+    "journal": "Trends in endocrinology and metabolism: TEM",
+    "pubtype": [
+      "Journal Article",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28057414/",
+    "abstract": "As the population ages, neurodegenerative diseases such as Alzheimer's disease (AD) are becoming a significant burden on patients, their families, and health-care systems. Neurodegenerative processes may start up to 15 years before outward signs and symptoms of AD, as evidenced by data from AD patients and mouse models. A major genetic risk factor for late-onset AD is the \u025b4 isoform of apolipoprotein E (ApoE4), which is present in almost 20% of the population. In this review we discuss the contribution of ApoE receptor signaling to the function of each component of the tripartite synapse - the axon terminal, the postsynaptic dendritic spine, and the astrocyte - and examine how these systems fail in the context of ApoE4 and AD."
+  },
+  {
+    "pmid": "16373604",
+    "pmcid": "",
+    "doi": "10.1161/01.ATV.0000201282.64751.47",
+    "year": "2006",
+    "pubdate": "2006 Mar",
+    "title": "Apolipoprotein E recycling: implications for dyslipidemia and atherosclerosis.",
+    "authors": "Heeren J; Beisiegel U; Grewal T",
+    "journal": "Arteriosclerosis, thrombosis, and vascular biology",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/16373604/",
+    "abstract": "After receptor-mediated endocytosis, the intracellular fate of triglyceride-rich lipoproteins (TRLs) is far more complex than the classical degradation pathway of low-density lipoproteins. Once internalized, TRLs disintegrate in peripheral endosomes, followed by a differential sorting of TRL components. Although core lipids and apolipoprotein B are targeted to lysosomes, the majority of TRL-derived apolipoprotein E (apoE) remains in peripheral recycling endosomes. This pool of TRL-derived apoE is then mobilized by high-density lipoproteins (HDLs) or HDL-derived apoA-I to be recycled back to the plasma membrane, followed by apoE resecretion and the subsequent formation of apoE-containing HDL. The HDL-induced recycling of apoE is accompanied by cholesterol efflux and involves the internalization and targeting of HDL-derived apoA-I to endosomes containing both apoE and cholesterol. These findings point to a yet unknown intracellular link between TRL-derived apoE, cellular cholesterol transport, and HDL metabolism. Recent studies provide first evidence that impaired recycling of TRL-derived apoE4, but not apoE3, is associated with intracellular cholesterol accumulation, which might explain some well-documented effects of apoE4 on HDL metabolism. This review summarizes the current understanding of apoE recycling and its potential role in the regulation of plasma apoE levels in the postprandial state."
+  },
+  {
+    "pmid": "39600269",
+    "pmcid": "",
+    "doi": "10.24976/Discov.Med.202436190.196",
+    "year": "2024",
+    "pubdate": "2024 Nov",
+    "title": "Exosomes, Endosomes, and Caveolae as Encouraging Targets with Favorable Gut Microbiota for the Innovative Treatment of Alzheimer's Diseases.",
+    "authors": "Nakashima M; Suga N; Fukumoto A; Yoshikawa S; Matsuda S",
+    "journal": "Discovery medicine",
+    "pubtype": [
+      "Journal Article",
+      "Review",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39600269/",
+    "abstract": "Neurodegenerative diseases are characterized by progressive damage to specific neuronal cells, resulting in cognitive impairments. Alzheimer's disease is one of the most common types of cognitive impairments. Until recently, strategies that prevent its clinical progression have remained elusive. It has been suggested that oxidative stress, mitochondrial injury, and inflammation might lead to brain cell death in many neurological disorders. Therefore, the identification of effective neuroprotective agents is a research priority, and several autophagy-targeted bioactive compounds are promising candidate therapeutics for the prevention of brain cell damage. Some Alzheimer's disease risk genes expressed within the brain are linked to cholesterol metabolism, lipid transport, endocytosis, exocytosis, and/or caveolae formation, suggesting fruitful therapeutic targets for the treatment of cognitive impairments. Among them, a well-known genetic risk factor for late-onset Alzheimer's disease is allelic variation of the Apolipoprotein E (APOE) genes. APOE proteins may regulate aspects of cellular homeostasis, which is perturbed in the brain in Alzheimer's disease. Interestingly, the Apolipoprotein E \u03b54 allele (APOE4) protein is related to autophagy and to the biogenesis of caveolae, endosomes, and exosomes, processes which might consequently be involved in the pathogenesis of neurodegenerative diseases, including Alzheimer's disease. Recent research suggests that modification of the diet and/or gut-microbiota could be effective for treatment of various neurodegenerative diseases. Collectively, this research direction has the potential to improve clinical care through disease-modifying treatment strategies with benefits for patients with neurodegenerative diseases."
+  },
+  {
+    "pmid": "10818506",
+    "pmcid": "",
+    "doi": "10.1111/j.1749-6632.2000.tb06367.x",
+    "year": "2000",
+    "pubdate": "2000 Apr",
+    "title": "Apolipoprotein E, smooth muscle cells and the pathogenesis of cerebral amyloid angiopathy: the potential role of impaired cerebrovascular A beta clearance.",
+    "authors": "Prior R; Wihl G; Urmoneit B",
+    "journal": "Annals of the New York Academy of Sciences",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/10818506/",
+    "abstract": "Cerebral amyloid angiopathy (CAA) is caused by the deposition of beta-amyloid (A beta) in Alzheimer disease brains. It also occurs isolated, representing a major cause for cerebral hemorrhage in the elderly. The E4 genotype of apolipoprotein E (ApoE) is a risk factor for CAA; however, the molecular mechanism underlying this genetic association is unknown. Various findings suggest that cerebrovascular A beta is derived from the soluble A beta contained in the cortical extracellular space or the cerebrospinal fluid (CSF) that communicates and surrounds small cortical or leptomeningeal vessels. CAA deposits are always intimately associated with smooth muscle cells (SMCs) or SMC-derived pericytes. As we have previously reported, SMCs internalize A beta in vitro via a lipoprotein pathway involving ApoE and the low-density lipoprotein receptor family. Internalized A beta is subsequently located to lysosomes, suggesting its intracellular degradation. We show that A beta is internalized via multiple pathways, because class A and class B scavenger receptors are also colocalized to A beta-containing endosomes in SMCs, and A beta uptake is inhibited by various scavenger receptor antagonists. It has been recently shown for different cell types that the cellular uptake of ApoE is more efficient for the ApoE3 isoform when compared to ApoE4 and that this isoform-specific difference depends on the presence of heparan sulfate proteoglycan (HSPG). HSPG is produced by SMCs and promotes A beta fibrillogenesis. We propose a pathogenetic model of CAA, in which the ApoE- and HSPG-mediated clearance of CSF-derived A beta peptides by SMCs protects the vascular extracellular matrix against critical A beta concentrations. Impairment of this pathway or its reduced efficiency in carriers of the ApoE4 genotype may increase the risk of developing CAA."
+  },
+  {
+    "pmid": "16255374",
+    "pmcid": "",
+    "doi": "",
+    "year": "2005",
+    "pubdate": "2005 Sep 11",
+    "title": "[Cholesterol and Alzheimer's disease].",
+    "authors": "K\u00e1lm\u00e1n J; Janka Z",
+    "journal": "Orvosi hetilap",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Review"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/16255374/",
+    "abstract": "Epidemiological, biochemical and pharmacological investigations provide increasing number of evidences that altered cholesterol metabolism contributes to the development of Alzheimer's disease. The objective of the present paper is to review existing information about the links of cholesterol and amyloid metabolism from the clinical and proposed etiological viewpoints of the most frequent dementing disorder in Hungary. Beta-amyloid peptide, the major component of the senile plaques in the Alzheimer's disease brains is the end product of the abnormal post-translational processing of its precursor, called amyloid precursor protein. The compartmentation of the amyloid precursor protein molecule within the cell membrane is regulated by the cholesterol content of the bilayers. The amyloid precursor protein molecule could be present either in-, or outside of the membrane rafts. Any kind of process, which alters the compartmentation preference of the amyloid precursor protein molecule, by transferring it to the membrane rafts, favours beta- and gamma-secretase cleavage, and should be recognised as an amyloidogenic process. If the blood-brain barrier is intact, the brain is not able to take up the lipoprotein particles responsible for the transport of cholesterol. Instead of the active uptake, neurons and glial cells synthetize cholesterol de novo, in a process, where the rate limiting enzyme is 3-hydroxy-3-methylglutaryl coenzyme A. On the other hand, the brain specific CYP46A1 enzyme is responsible for the degradation of cholesterol into a water soluble metabolite, called 24S-OH cholesterol. The decreased CYP46A1 activity in the brain of Alzheimer's disease patients raises membrane cholesterol levels, and as a consequence the amyloid precursor protein is shifted and deposited in the cholesterol rich lipid rafts leading to beta-amyloid peptide specific metabolism. Among the polymorphic variants of the apolipoprotein E gene, the E4 allele is considered as a major risk factor for Alzheimer's disease. The E4 allele carrier Alzheimer's disease probands have increased amyloid burden, decreased beta-amyloid peptide degradation, and less effective neuronal repair mechanisms. Even as early as age 30, patients with Niemann-Pick Type C disease show clinical and neuropathological signs of Alzheimer's disease. The point mutation of the protein responsible for the endosomal transport of cholesterol is considered as a major cause of the beta-amyloid peptide deposition in the brain of Niemann-Pick Type C patients. One of the most exciting recent discovery, that Niemann-Pick Type C disease could be recognised as a disease model for Alzheimer's disease. New, promising cholesterol metabolism related therapeutic approaches are discussed, but it is emphasized that the clinical evidences regarding their efficacy in Alzheimer's disease are still missing."
+  },
+  {
+    "pmid": "43132032",
+    "pmcid": "PMC13873319",
+    "doi": "10.1016/j.str.2026.11.007",
+    "year": "2026",
+    "pubdate": "2026 Dec 03",
+    "title": "Structures of the human endosomal Na(+)/H(+) exchanger NHE6.",
+    "authors": "Schmiege P; Shaikh H; Lambert M; Xing Z; Herz J; Li X",
+    "journal": "Structure (London, England : 1993)",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43132032/",
+    "abstract": "Sodium/hydrogen exchanger 6 (NHE6), a member of the Na+/H+ exchanger superfamily, regulates endosomal pH by exchanging luminal H+ for cytoplasmic Na+, counterbalancing the acidifying action of the V-ATPase to maintain cellular homeostasis. Most mutations in NHE6 lead to endosomal hyperacidification. Modulating the activity of NHE6 has been shown to prevent the consequences of apolipoprotein E4 (ApoE4) isoform-specific self-association in early endosomes, presenting a promising therapeutic approach for the prevention of Alzheimer's disease. Here, we report the cryoelectron microscopy (cryo-EM) structures of human NHE6 at different pHs and salt concentrations. NHE6 contains 13 transmembrane-helices (TMs) and forms a homodimer. We performed solid-supported membrane (SSM) electrophysiology to identify the key residues responsible for sodium engagement. In comparison with previously determined structures of other NHE family members, NHE6 reveals distinct structural features that govern lipid binding. Thus, these findings provide a structural framework by which NHE6 regulates endosomal pH homeostasis."
+  },
+  {
+    "pmid": "21699199",
+    "pmcid": "",
+    "doi": "10.1021/bi2006702",
+    "year": "2011",
+    "pubdate": "2011 Jul 26",
+    "title": "Self-association and stability of the ApoE isoforms at low pH: implications for ApoE-lipid interactions.",
+    "authors": "Garai K; Baban B; Frieden C",
+    "journal": "Biochemistry",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q3"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/21699199/",
+    "abstract": "Apolipoprotein E (apoE) isoforms are known to differentially accumulate in the lysosomes of neuronal cells, and the deleterious effects of the apoE4 isoform in Alzheimer's disease may relate to its properties at the low lysosomal pH. However, the effect of pH on the molecular properties of full-length apoE is unclear. Here we examine the pH dependence of the monomer-dimer-tetramer reaction, of lipid binding, and of the stability of the three major apoE isoforms. Using FRET measurements, we find that the association-dissociation behavior of apoE proteins changes dramatically with changes in pH. At pH 4.5, approximating the pH of the lysosome, rate constants for association and dissociation are 2-10 times faster than those at pH 7.4. Aggregation beyond the tetrameric form is also more evident at lower pH values. Stability, as measured by urea denaturation at pH 4.5, is found to be considerably greater than that at neutral pH and to be isoform dependent. Lipid binding, as measured by turbidity clearance of unilamellar vesicles of DMPC, is faster at acidic pH values and consistent with our previous hypothesis that it is only the monomeric form of apoE that binds lipid tightly. Since apoE is more stable at pH 4.5 than at neutral pH, the more rapid apoE-lipid interactions at low pH are not correlated with the stability of the apoE isoforms, but rather to the faster association-dissociation behavior. Our results indicate that pathological behavior of apoE4 may arise from altered molecular properties of this protein at the acidic pH of the lysosome."
+  },
+  {
+    "pmid": "30496349",
+    "pmcid": "PMC6308312",
+    "doi": "10.1093/brain/awy289",
+    "year": "2019",
+    "pubdate": "2019 Jan 01",
+    "title": "Apolipoprotein E4 genotype compromises brain exosome production.",
+    "authors": "Peng KY; P\u00e9rez-Gonz\u00e1lez R; Alldred MJ; Goulbourne CN; Morales-Corraliza J; Saito M; Saito M; Ginsberg SD; Mathews PM; Levy E",
+    "journal": "Brain : a journal of neurology",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30496349/",
+    "abstract": "In addition to being the greatest genetic risk factor for Alzheimer's disease, expression of the \u025b4 allele of apolipoprotein E can lead to cognitive decline during ageing that is independent of Alzheimer's amyloid-\u03b2 and tau pathology. In human post-mortem tissue and mouse models humanized for apolipoprotein E, we examined the impact of apolipoprotein E4 expression on brain exosomes, vesicles that are produced within and secreted from late-endocytic multivesicular bodies. Compared to humans or mice homozygous for the risk-neutral \u025b3 allele we show that the \u025b4 allele, whether homozygous or heterozygous with an \u025b3 allele, drives lower exosome levels in the brain extracellular space. In mice, we show that the apolipoprotein E4-driven change in brain exosome levels is age-dependent: while not present at age 6 months, it is detectable at 12 months of age. Expression levels of the exosome pathway regulators tumor susceptibility gene 101 (TSG101) and Ras-related protein Rab35 (RAB35) were found to be reduced in the brain at the protein and mRNA levels, arguing that apolipoprotein E4 genotype leads to a downregulation of exosome biosynthesis and release. Compromised exosome production is likely to have adverse effects, including diminishing a cell's ability to eliminate materials from the endosomal-lysosomal system. This reduction in brain exosome levels in 12-month-old apolipoprotein E4 mice occurs earlier than our previously reported brain endosomal pathway changes, arguing that an apolipoprotein E4-driven failure in exosome production plays a primary role in endosomal and lysosomal deficits that occur in apolipoprotein E4 mouse and human brains. Disruption of these interdependent endosomal-exosomal-lysosomal systems in apolipoprotein E4-expressing individuals may contribute to amyloidogenic amyloid-\u03b2 precursor protein processing, compromise trophic signalling and synaptic function, and interfere with a neuron's ability to degrade material, all of which are events that lead to neuronal vulnerability and higher risk of Alzheimer's disease development. Together, these data suggest that exosome pathway dysfunction is a previously unappreciated component of the brain pathologies that occur as a result of apolipoprotein E4 expression."
+  },
+  {
+    "pmid": "38777335",
+    "pmcid": "PMC11141728",
+    "doi": "10.1111/tra.12937",
+    "year": "2024",
+    "pubdate": "2024 May",
+    "title": "Apolipoprotein E2 Expression Alters Endosomal Pathways in a Mouse Model With Increased Brain Exosome Levels During Aging.",
+    "authors": "Peng KY; Liemisa B; Pasato J; D'Acunzo P; Pawlik M; Heguy A; Penikalapati SC; Labuza A; Pidikiti H; Alldred MJ; Ginsberg SD; Levy E; Mathews PM",
+    "journal": "Traffic (Copenhagen, Denmark)",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38777335/",
+    "abstract": "The polymorphic APOE gene is the greatest genetic determinant of sporadic Alzheimer's disease risk: the APOE4 allele increases risk, while the APOE2 allele is neuroprotective compared with the risk-neutral APOE3 allele. The neuronal endosomal system is inherently vulnerable during aging, and APOE4 exacerbates this vulnerability by driving an enlargement of early endosomes and reducing exosome release in the brain of humans and mice. We hypothesized that the protective effects of APOE2 are, in part, mediated through the endosomal pathway. Messenger RNA analyses showed that APOE2 leads to an enrichment of endosomal pathways in the brain when compared with both APOE3 and APOE4. Moreover, we show age-dependent alterations in the recruitment of key endosomal regulatory proteins to vesicle compartments when comparing APOE2 to APOE3. In contrast to the early endosome enlargement previously shown in Alzheimer's disease and APOE4 models, we detected similar morphology and abundance of early endosomes and retromer-associated vesicles within cortical neurons of aged APOE2 targeted-replacement mice compared with APOE3. Additionally, we observed increased brain extracellular levels of endosome-derived exosomes in APOE2 compared with APOE3 mice during aging, consistent with enhanced endosomal cargo clearance by exosomes to the extracellular space. Our findings thus demonstrate that APOE2 enhances an endosomal clearance pathway, which has been shown to be impaired by APOE4 and which may be protective due to APOE2 expression during brain aging."
+  },
+  {
+    "pmid": "37726747",
+    "pmcid": "PMC10510282",
+    "doi": "10.1186/s13024-023-00652-1",
+    "year": "2023",
+    "pubdate": "2023 Sep 19",
+    "title": "Regulation of the hippocampal translatome by Apoer2-ICD release.",
+    "authors": "Wasser CR; Werthmann GC; Hall EM; Kuhbandner K; Wong CH; Durakoglugil MS; Herz J",
+    "journal": "Molecular neurodegeneration",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37726747/",
+    "abstract": "BACKGROUND: ApoE4, the most significant genetic risk factor for late-onset Alzheimer's disease (AD), sequesters a pro-synaptogenic Reelin receptor, Apoer2, in the endosomal compartment and prevents its normal recycling. In the adult brain, Reelin potentiates excitatory synapses and thereby protects against amyloid-\u03b2 toxicity. Recently, a gain-of-function mutation in Reelin that is protective against early-onset AD has been described. Alternative splicing of the Apoer2 intracellular domain (Apoer2-ICD) regulates Apoer2 signaling. Splicing of juxtamembraneous exon 16 alters the \u03b3-secretase mediated release of the Apoer2-ICD as well as synapse number and LTP, and inclusion of exon 19 ameliorates behavioral deficits in an AD mouse model. The Apoer2-ICD has also been shown to alter transcription of synaptic genes. However, the role of Apoer2-ICD release upon transcriptional regulation and its role in AD pathogenesis is unknown.\nMETHODS: To assess in vivo mRNA-primed ribosomes specifically in hippocampi transduced with Apoer2-ICD splice variants, we crossed wild-type, cKO, and Apoer2 cleavage-resistant mice to a Cre-inducible translating ribosome affinity purification (TRAP) model. This allowed us to perform RNA-Seq on ribosome-loaded mRNA harvested specifically from hippocampal cells transduced with Apoer2-ICDs.\nRESULTS: Across all conditions, we observed ~4,700 altered translating transcripts, several of which comprise key synaptic components such as extracellular matrix and focal adhesions with concomitant perturbation of critical signaling cascades, energy metabolism, translation, and apoptosis. We further demonstrated the ability of the Apoer2-ICD to rescue many of these altered transcripts, underscoring the importance of Apoer2 splicing in synaptic homeostasis. A variety of these altered genes have been implicated in AD, demonstrating how dysregulated Apoer2 splicing may contribute to neurodegeneration.\nCONCLUSIONS: Our findings demonstrate how alternative splicing of the APOE and Reelin receptor Apoer2 and release of the Apoer2-ICD regulates numerous translating transcripts in mouse hippocampi in vivo. These transcripts comprise a wide range of functions, and alterations in these transcripts suggest a mechanistic basis for the synaptic deficits seen in Apoer2 mutant mice and AD patients. Our findings, together with the recently reported AD-protective effects of a Reelin gain-of-function mutation in the presence of an early-onset AD mutation in Presenilin-1, implicate the Reelin/Apoer2 pathway as a target for AD therapeutics."
+  },
+  {
+    "pmid": "33403386",
+    "pmcid": "",
+    "doi": "10.1093/glycob/cwaa120",
+    "year": "2021",
+    "pubdate": "2021 Aug 07",
+    "title": "Reversal of apolipoprotein E4-dependent or chemical-induced accumulation of APP degradation products by vitamin C-induced release of heparan sulfate from glypican-1.",
+    "authors": "Cheng F; Fransson L\u00c5; Mani K",
+    "journal": "Glycobiology",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33403386/",
+    "abstract": "The Apolipoprotein E4 (ApoE4) genotype is the most influential risk factor for sporadic Alzheimer's disease. It appears to be associated with retarded endosome-to-autophagosome trafficking. The amyloid precursor protein (APP) and the heparan sulfate (HS)-containing proteoglycan glypican-1 (Gpc-1) are both processed in endosomes, and mutually regulated by the APP degradation products and the released HS. We have investigated APP and Gpc-1 processing in ApoE3 and ApoE4 expressing human fibroblasts, in human neural stem cells (NSC) exposed to the cholesterol transport inhibitor U18666A and in induced neurons obtained by reprogramming of ApoE fibroblasts (ApoE-iN). We have used immunofluorescence microscopy, flow cytometry, and sodium dodecyl sulfate-polyacrylamide gel electrophoresis western blotting with antibodies recognizing the released HS, APP, amyloid \u03b2(A\u03b2), late endosomes (Rab7), autophagosomes (LC3) and neurons (Tuj1). We found that the capacity to release HS was not fully utilized in ApoE4 expressing fibroblasts and that HS-A\u03b2 complexes accumulated in the nuclei. In ApoE3 fibroblasts, the \u03b2-cleaved APP C-terminal fragment (\u03b2-CTF) and A\u03b2 were primarily present in late endosomes and autophagosomes. When HS release from Gpc-1 was enhanced by ascorbate in ApoE4/4 fibroblasts, there was efficient transfer of A\u03b2 and HS from the nuclei to autophagosomes. In U18666A-treated NSC as well as in ApoE4/4-iN we repeatedly found accumulation of APP degradation products (\u03b2-CTF/A\u03b2). This was reversed by subsequent exposure to ascorbate or dehydroascorbic acid."
+  },
+  {
+    "pmid": "11162242",
+    "pmcid": "",
+    "doi": "10.1006/nbdi.2000.0362",
+    "year": "2001",
+    "pubdate": "2001 Feb",
+    "title": "The endosomal trafficking of apolipoprotein E3 and E4 in cultured human brain neurons and astrocytes.",
+    "authors": "DeKroon RM; Armati PJ",
+    "journal": "Neurobiology of disease",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/11162242/",
+    "abstract": "The association of the E4 isoform of apolipoprotein E (apoE) as a genetic risk factor for late onset Alzheimer's disease (AD) has been well established. Central nervous system (CNS) neurons are specifically affected so that defining the mechanisms by which two of the major human apoE isoforms act within CNS neurons is important to our understanding of their effect on neuronal maintenance and function. We have developed a cell culture model using human brain tissue to characterize exogenous apoE transport. We have tracked the association of apoE3 and E4 with CD63, the GTP-binding protein rab5a and the acidic hydrolase cathepsin D, which localize lysosomes, early endosomes, and late endosomes/lysosomes, respectively. Double immunostaining and confocal laser scanning microscopy revealed by z-series that after 30 min most intraneuronal apoE colocalized with rab5a, whereas no astrocyte apoE/rab5a colocalization was detected. Conversely, apoE3 and CD63 did not colocalize in neurons, even after 1 h, but was colocalized in astrocytes. Also, there was approximately 9% apoE3 colocalization with cathepsin D in neurons, whereas up to 87% of apoE4 vesicles were colocalized. In astrocytes, the proportion of apoE3 colocalized with cathepsin D was greater than that in neurons, but still significantly different from that found with apoE4. These immunohistological data demonstrate that, in neurons, apoE can be endocytosed via a rab5a-regulated vesicle-mediated pathway and that beyond this stage there may be isoform specific differences in apoE trafficking present in both neurons and astrocytes."
+  },
+  {
+    "pmid": "15485881",
+    "pmcid": "",
+    "doi": "10.1074/jbc.M409324200",
+    "year": "2004",
+    "pubdate": "2004 Dec 31",
+    "title": "Impaired recycling of apolipoprotein E4 is associated with intracellular cholesterol accumulation.",
+    "authors": "Heeren J; Grewal T; Laatsch A; Becker N; Rinninger F; Rye KA; Beisiegel U",
+    "journal": "The Journal of biological chemistry",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15485881/",
+    "abstract": "After internalization of triglyceride-rich lipoproteins (TRL) in hepatoma cells, TRL particles are immediately disintegrated in the early endosomal compartment. This involves the targeting of lipids and apoprotein B along the degradative pathway and the recycling of TRL-derived apoE through recycling endosomes. Re-secretion of apoE is accompanied by the concomitant association of apoE and cellular cholesterol with high-density lipoproteins (HDL). Since epidemiological data showed that apoE3 and apoE4 have differential effects on HDL metabolism, we investigated whether the intracellular processing of TRL-derived apoE4 differs from apoE3-TRL. In this study, we demonstrated by radioactive and immunofluorescence uptake experiments that cell-surface binding and internalization of TRL-derived apoE4 are increased compared with apoE3 in hepatoma cells. Pulse-chase experiments revealed that HDL-induced recycling, but not disintegration and degradation, of apoE4-enriched TRL is strongly reduced in these cells. Furthermore, impaired HDL-induced apoE4 recycling is associated with reduced cholesterol efflux. Studies performed in Tangier fibroblasts showed that apoE recycling does not depend on ATP-binding cassette transporter A1 activity. These studies provide initial evidence that impaired recycling of apoE4 could interfere with intracellular cholesterol transport and contribute to the pathophysiological lipoprotein profile observed in apoE4 homozygotes."
+  },
+  {
+    "pmid": "35351864",
+    "pmcid": "PMC8964762",
+    "doi": "10.1038/s41398-022-01881-6",
+    "year": "2022",
+    "pubdate": "2022 Mar 29",
+    "title": "Effects of APOE4 allelic dosage on lipidomic signatures in the entorhinal cortex of aged mice.",
+    "authors": "Miranda AM; Ashok A; Chan RB; Zhou B; Xu Y; McIntire LB; Area-Gomez E; Di Paolo G; Duff KE; Oliveira TG; Nuriel T",
+    "journal": "Translational psychiatry",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35351864/",
+    "abstract": "Apolipoprotein E \u03b54 (APOE4) is the primary genetic risk factor for the late-onset form of Alzheimer's disease (AD). Although the reason for this association is not completely understood, researchers have uncovered numerous effects of APOE4 expression on AD-relevant brain processes, including amyloid beta (A\u03b2) accumulation, lipid metabolism, endosomal-lysosomal trafficking, and bioenergetics. In this study, we aimed to determine the effect of APOE4 allelic dosage on regional brain lipid composition in aged mice, as well as in cultured neurons. We performed a targeted lipidomic analysis on an AD-vulnerable brain region (entorhinal cortex; EC) and an AD-resistant brain region (primary visual cortex; PVC) from 14-15 month-old APOE3/3, APOE3/4, and APOE4/4 targeted replacement mice, as well as on neurons cultured with conditioned media from APOE3/3 or APOE4/4 astrocytes. Our results reveal that the EC possesses increased susceptibility to APOE4-associated lipid alterations compared to the PVC. In the EC, APOE4 expression showed a dominant effect in decreasing diacylglycerol (DAG) levels, and a semi-dominant, additive effect in the upregulation of multiple ceramide, glycosylated sphingolipid, and bis(monoacylglycerol)phosphate (BMP) species, lipids known to accumulate as a result of endosomal-lysosomal dysfunction. Neurons treated with conditioned media from APOE4/4 vs. APOE3/3 astrocytes showed similar alterations of DAG and BMP species to those observed in the mouse EC. Our results suggest that APOE4 expression differentially modulates regional neuronal lipid signatures, which may underlie the increased susceptibility of EC-localized neurons to AD pathology."
+  },
+  {
+    "pmid": "11246228",
+    "pmcid": "",
+    "doi": "10.1002/1098-1136(20010315)33:4<298::aid-glia1028>3.0.co;2-n",
+    "year": "2001",
+    "pubdate": "2001 Mar 15",
+    "title": "Synthesis and processing of apolipoprotein E in human brain cultures.",
+    "authors": "Dekroon RM; Armati PJ",
+    "journal": "Glia",
+    "pubtype": [
+      "Journal Article"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/11246228/",
+    "abstract": "Apolipoprotein E (apoE) plays a role in the distribution of lipid within many organs and cell types in the human body, including neurons and astrocytes of the central nervous system (CNS). The apoE4 isoform is also a genetic risk factor for late onset Alzheimer's disease (AD). However, the mechanism by which apoE is involved in AD is largely unknown. In order to understand how apoE is involved in the distribution of lipid in the CNS, we sought to investigate not only the origin of intraneuronal apoE, but the pathway by which it is processed once synthesized. We have established that human neurons can synthesize apoE in the presence of astrocytes, and that intracellular neuronal apoE is processed through the rough endoplasmic reticulum, golgi, and CD63-positive lysosomes where it may be stored before secretion. Our results also suggest that apoE synthesis is regulated by a feedback mechanism, controlled by the neuron itself. This regulatory mechanism may be essential to the maintenance of neuronal cholesterol concentrations and in turn membrane stability."
+  },
+  {
+    "pmid": "19793104",
+    "pmcid": "",
+    "doi": "10.1111/j.1440-1681.2009.05306.x",
+    "year": "2009",
+    "pubdate": "2009 Dec",
+    "title": "Effects of hydrogen peroxide and apolipoprotein E isoforms on apolipoprotein E trafficking in HepG2 cells.",
+    "authors": "Sabaretnam T; Harris MJ; Kockx M; Witting PK; Le Couteur DG; Kritharides L",
+    "journal": "Clinical and experimental pharmacology & physiology",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/19793104/",
+    "abstract": "1. The major source of apolipoprotein E (apoE) is the liver. In the present study, the effects of oxidative stress and apoE isoforms on apoE distribution and trafficking were established using the HepG2 liver tumour cell line. 2. Hydrogen peroxide (0, 25, 250 and 1000 micromol/L) was associated with rapid and concentration-dependent redistribution of apoE into the early endosomal compartment. This redistribution was achieved with a much lower concentration (25 micromol/L) than that needed to induce changes in intracellular apoE mRNA expression, apoE protein levels and markers of oxidative stress (250-1000 micromol/L). 3. Live cell imaging of apoE3-green fluorescent protein revealed a significant decrease in traffic velocity in response to oxidative stress. 4. The E4 isoform was associated with reduced trafficking velocity compared with the E3 isoform under basal conditions. 5. The results indicate that oxidative stress and apoE isoforms influence apoE trafficking and distribution within HepG2 cells. Altered apoE hepatocyte trafficking may provide a mechanistic link between oxidative stress, ageing and some diseases in older people."
+  },
+  {
+    "pmid": "37482615",
+    "pmcid": "PMC10363304",
+    "doi": "10.1186/s40478-023-01623-9",
+    "year": "2023",
+    "pubdate": "2023 Jul 23",
+    "title": "Carboxyl truncation of \u03b1-synuclein occurs early and is influenced by human APOE genotype in transgenic mouse models of \u03b1-synuclein pathogenesis.",
+    "authors": "Lloyd GM; Long B; Quintin S; Sorrentino ZA; Gorion KM; Bell BM; Carrillo D; Sullivan P; Borchelt D; Giasson BI",
+    "journal": "Acta neuropathologica communications",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37482615/",
+    "abstract": "Post-translational modifications to the carboxyl (C) terminus domain of \u03b1-synuclein can play an important role in promoting the pathologic aggregation of \u03b1-synuclein. Various cleavages that diminish this highly charged, proline-rich region can result in exposure of hydrophobic, aggregation-prone regions, thereby accelerating the aggregation kinetics of \u03b1-synuclein into misfolded, pathologic forms. C-terminally truncated forms of \u03b1-synuclein are abundant in human diseased brains compared to controls, suggesting a role in disease pathogenesis. Factors that alter the homeostatic proteolytic processing of \u03b1-synuclein may ultimately tip the balance towards a progressive disease state. Apolipoprotein E (APOE) has been implicated in the acceleration of cognitive impairment in patients with Lewy body diseases. The APOE4 isoform has\u00a0been found to cause dysregulation in the endosomal-lysosomal pathway, which could result in altered \u03b1-synuclein degradation as a potential mechanism for promoting its pathologic misfolding. Herein, we investigate the spatiotemporal accumulation of C-terminally truncated \u03b1-synuclein in a seeded and progressive mouse model of synucleinopathy. Furthermore, we study how this process is influenced in the context of mice that are altered to express either the human APOE3 or APOE4 isoforms. We found that specific C-terminal truncation of \u03b1-synuclein occurs at early stages of pathogenesis. We also found that proteolytic processing of this domain differs across various brain regions and is influenced by the presence of different human APOE isoforms. Our data demonstrate an early pathogenic role for C-terminally truncated \u03b1-synuclein, and highlight the influence of APOE isoforms in modulating its impact."
+  },
+  {
+    "pmid": "17428983",
+    "pmcid": "PMC6672528",
+    "doi": "10.1523/JNEUROSCI.3993-06.2007",
+    "year": "2007",
+    "pubdate": "2007 Apr 11",
+    "title": "Apolipoprotein receptor 2 and X11 alpha/beta mediate apolipoprotein E-induced endocytosis of amyloid-beta precursor protein and beta-secretase, leading to amyloid-beta production.",
+    "authors": "He X; Cooley K; Chung CH; Dashti N; Tang J",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "pubtype": [
+      "Comparative Study",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/17428983/",
+    "abstract": "The homeostasis of amyloid-beta (Abeta) in the brain is critical to the pathogenesis of Alzheimer's disease (AD). Abeta is a fragment of amyloid-beta precursor protein (APP) generated in neurons by two proteases, beta- and gamma-secretases. APP and beta-secretase, both present on cell surface, are endocytosed into endosomes to produce Abeta. The molecular mechanism by which neurons trigger the production of Abeta is poorly understood. We describe here evidence that the binding of lipid-carrying apolipoprotein E (ApoE) to receptor apolipoprotein E receptor 2 (ApoER2) triggers the endocytosis of APP, beta-secretase, and ApoER2 in neuroblastoma cells, leading to the production of Abeta. This mechanism, mediated by adaptor protein X11alpha or X11beta (X11alpha/beta), whose PTB (phosphotyrosine-binding) domain binds to APP and a newly recognized motif in the cytosolic domain of ApoER2. Isomorphic form ApoE4 triggers the production of more Abeta than by ApoE2 or ApoE3; thus, it may play a role in the genetic risk of ApoE4 for the sporadic AD. The mechanism, which functions independently from Reelin-ApoER2 interaction, also provides a link between lipid uptake and Abeta production, which may be important for the regulation of neuronal activity."
+  },
+  {
+    "pmid": "24154541",
+    "pmcid": "PMC3919009",
+    "doi": "10.1093/hmg/ddt525",
+    "year": "2014",
+    "pubdate": "2014 Mar 01",
+    "title": "Human APOE genotype affects intraneuronal A\u03b21-42 accumulation in a lentiviral gene transfer model.",
+    "authors": "Zhao W; Dumanis SB; Tamboli IY; Rodriguez GA; Jo Ladu M; Moussa CE; William Rebeck G",
+    "journal": "Human molecular genetics",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24154541/",
+    "abstract": "Intraneuronal accumulation of \u03b2-amyloid (A\u03b2)42 is one of the earliest pathological events in humans and in animal models of Alzheimer's disease (AD). Apolipoprotein E 4 (APOE4) is the major identified genetic risk factor for late-onset AD, with A\u03b2 deposition beginning earlier in apoE4-positive subjects. To directly determine the effects of APOE genotype on intraneuronal accumulation of A\u03b21-42 at the onset of AD pathogenesis, we introduced lentiviral A\u03b21-42 into the cortex of APOE targeted replacement (TR) mice at the age of 8-9 months. We demonstrated a significant isoform-dependent effect of human APOE, with dramatically enhanced intracellular A\u03b21-42 deposits in the cerebral cortex of APOE4-TR mice 2 weeks after injection. Double-immunofluorescent staining showed that intracellular accumulation of lentiviral A\u03b21-42 was mainly present in neurons, localized to late endosomes/lysosomes. This intraneuronal accumulation of A\u03b21-42 correlated with increased tau phosphorylation and cell death in the ipsilateral cortex around the injection site. A\u03b21-42 was also observed in microglia, but not in astrocytes. Quantitative analysis revealed more neurons with A\u03b21-42 while less microglia with A\u03b21-42 nearest to the injection site of A\u03b21-42 lentivirus in APOE4-TR mice. Finally, apoE was present in neurons of the ipsilateral cortex of APOE-TR mice at 2 weeks after lentivirus injection, in addition to astrocytes and microglia in both the ipsilateral and contralateral cerebral cortex. Taken together, these results demonstrate that apoE4 tips the balance of the glial and neuronal A\u03b2 toward the intraneuronal accumulation of A\u03b2."
+  },
+  {
+    "pmid": "21210284",
+    "pmcid": "",
+    "doi": "10.1007/s00702-010-0572-7",
+    "year": "2011",
+    "pubdate": "2011 May",
+    "title": "Amyloid-\u03b2 protein modulates the perivascular clearance of neuronal apolipoprotein E in mouse models of Alzheimer's disease.",
+    "authors": "Rolyan H; Feike AC; Upadhaya AR; Waha A; Van Dooren T; Haass C; Birkenmeier G; Pietrzik CU; Van Leuven F; Thal DR",
+    "journal": "Journal of neural transmission (Vienna, Austria : 1996)",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/21210284/",
+    "abstract": "The deposition of amyloid-\u03b2 protein (A\u03b2) in the brain is a hallmark of Alzheimer's disease (AD). Apolipoprotein E (apoE) is involved in the clearance of A\u03b2 from brain and the APOE \u03b54 allele is a major risk factor for sporadic AD. We have recently shown that apoE is drained into the perivascular space (PVS), where it co-localizes with A\u03b2. To further clarify the role of apoE in perivascular clearance of A\u03b2, we studied apoE-transgenic mice over-expressing human apoE4 either in astrocytes (GE4) or in neurons (TE4). These animals were crossbred with amyloid precursor protein (APP)-transgenic mice and with APP-presenilin-1 (APP-PS1) double transgenic mice. Using an antibody that specifically detects human apoE (h-apoE), we observed that astroglial expression of h-apoE in GE4 mice leads to its perivascular drainage, whereas neuronal expression in TE4 mice does not, indicating that neuron-derived apoE is usually not the subject of perivascular drainage. However, h-apoE was observed not only in the PVS of APP-GE4 and APP-PS1-GE4 mice, but also in that of APP-TE4 and APP-PS1-TE4 mice. In all these mouse lines, we found co-localization of neuron-derived h-apoE and A\u03b2 in the PVS. A\u03b2 and h-apoE were also found in the cytoplasm of perivascular astrocytes indicating that astrocytes take up the neuron-derived apoE bound to A\u03b2, presumably prior to its clearance into the PVS. The uptake of apoE-A\u03b2 complexes into glial cells was further investigated in glioblastoma cells. It was mediated by \u03b1(2)macroglobulin receptor/low density lipoprotein receptor-related protein (LRP-1) and inhibited by adding receptor-associated protein (RAP). It results in endosomal A\u03b2 accumulation within these cells. These results suggest that neuronal apoE-A\u03b2 complexes, but not neuronal apoE alone, are substrates for LRP-1-mediated astroglial uptake, transcytosis, and subsequent perivascular drainage. Thus, the production of A\u03b2 and its interaction with apoE lead to the pathological perivascular drainage of neuronal apoE and provide insight into the pathological interactions of A\u03b2 with neuronal apoE metabolism."
+  },
+  {
+    "pmid": "9763475",
+    "pmcid": "PMC6792856",
+    "doi": "10.1523/JNEUROSCI.18-20-08311.1998",
+    "year": "1998",
+    "pubdate": "1998 Oct 15",
+    "title": "Protease inhibitor coinfusion with amyloid beta-protein results in enhanced deposition and toxicity in rat brain.",
+    "authors": "Frautschy SA; Horn DL; Sigel JJ; Harris-White ME; Mendoza JJ; Yang F; Saido TC; Cole GM",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/9763475/",
+    "abstract": "Amyloid beta-protein, Abeta, is normally produced in brain and is cleared by unknown mechanisms. In Alzheimer's disease (AD), Abeta accumulates in plaque-like deposits and is implicated genetically in neurodegeneration. Here we investigate mechanisms for Abeta degradation and Abeta toxicity in vivo, focusing on the effects of Abeta40, which is the peptide that accumulates in apolipoprotein E4-associated AD. Chronic intraventricular infusion of Abeta40 into rat brain resulted in limited deposition and toxicity. Coinfusion of Abeta40 with the cysteine protease inhibitor leupeptin resulted in increased extracellular and intracellular Abeta immunoreactivity. Analysis of gliosis and TUNEL in neuron layers of the frontal and entorhinal cortex suggested that leupeptin exacerbated Abeta40 toxicity. This was supported further by the neuronal staining of cathepsin B in endosomes or lysosomes, colocalizing with intracellular Abeta immunoreactivity in pyknotic cells. Leupeptin plus Abeta40 caused limited but significant neuronal phospho-tau immunostaining in the entorhinal cortex. Intriguingly, Abeta40 plus leupeptin induced intracellular accumulation of the more toxic Abeta, Abeta42, in a small group of septal neurons. Leupeptin infusion previously has been reported to interfere with lysosomal proteolysis and to result in the accumulation of lipofuscin, dystrophic neurites, tau- and ubiquitin-positive inclusions, and structures resembling paired helical filaments. Coinfusion of Abeta40 with the serine protease inhibitor aprotinin also increased diffuse extracellular deposition but reduced astrocytosis and TUNEL and was not associated with intracellular Abeta staining. Collectively, these data suggest that an age or Alzheimer's-related defect in lysosomal/endosomal function could promote Abeta deposition and DNA fragmentation in neurons and glia similar to that found in Alzheimer's disease."
+  },
+  {
+    "pmid": "15211064",
+    "pmcid": "",
+    "doi": "10.1159/000079189",
+    "year": "2004",
+    "pubdate": "2004",
+    "title": "Association between cathepsin D polymorphism and Alzheimer's disease in a Chinese Han population.",
+    "authors": "Li XQ; Chen D; Zhang ZX; Qu QM; Zhang JW",
+    "journal": "Dementia and geriatric cognitive disorders",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15211064/",
+    "abstract": "Cathepsin D (CTSD) is an intracellular aspartyl protease, which is active in the endosomal/lysosomal system. CTSD may play a role in Alzheimer's disease (AD) through cleaving the amyloid precursor protein into beta-amyloid peptide and degrading tau protein into fragments. A functional polymorphism in exon 2 of the cathepsin D gene (C-->T, Ala224Val) has recently been reported to increase the risk for AD in some of the Caucasian populations, with a significant overrepresentation of the T allele, but these reports have not been universally duplicated. We performed an association study between CTSD polymorphism and AD in 156 sporadic AD patients and 183 controls of Chinese Han ethnicity. Our data revealed that the distribution of CTSD genotypes and alleles was similar in patients and controls. No direct association was found between CTSD polymorphism and AD risk. There might be a weak synergistic interaction between CTSD T and APOEepsilon4 allele in increasing the risk for developing AD."
+  },
+  {
+    "pmid": "15843343",
+    "pmcid": "",
+    "doi": "",
+    "year": "2005",
+    "pubdate": "2005 Mar",
+    "title": "[The C224T polymorphism in the cathepsin D gene is not associated with sporadic Alzheimer's disease in Chinese].",
+    "authors": "Sun Y; Shi JJ; Zhang SZ; Tang MN; Han HY; Guo YB; Ma C; Liu XH; Li T",
+    "journal": "Yi chuan = Hereditas",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15843343/",
+    "abstract": "Cathepsin D is the major lysosomal/endosomal aspartic protease and exhibits beta- and gamma-secretase-like activity in vitro. Data from German suggest that the C224T polymorphism in the Cathepsin D gene (CTSD) exon 2 is strongly associated with the risk for Alzheimer's disease (AD). Meanwhile other studies have not been able to replicate the result. It's necessary to determine the genotype of the polymorphism in CTSD in Chinese sporadic AD patients and age-matched controls with normal cognition and examine possible association of the polymorphism with the disease. We find no strong evidence of association between the CTSD C224T polymorphism and Chinese sporadic AD. Whereas there may be a weak synergistic interaction between ApoE epsilon4 and CTSD T allele."
+  },
+  {
+    "pmid": "12151789",
+    "pmcid": "",
+    "doi": "10.1097/00001756-200207190-00015",
+    "year": "2002",
+    "pubdate": "2002 Jul 19",
+    "title": "Cerebrospinal fluid levels of beta-amyloid(42) in patients with Alzheimer's disease are related to the exon 2 polymorphism of the cathepsin D gene.",
+    "authors": "Papassotiropoulos A; Lewis HD; Bagli M; Jessen F; Ptok U; Schulte A; Shearman MS; Heun R",
+    "journal": "Neuroreport",
+    "pubtype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "source_type": "PubMed published",
+    "queries": [
+      "Q1"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/12151789/",
+    "abstract": "The intracellular aspartyl protease cathepsin D (catD) is involved in such Alzheimer's disease (AD)-related processes as the activation of the endosomal/lysosomal system and the cleavage of the amyloid precursor protein into amyloidogenic components, which may initiate neurodegeneration. A non-synonymous polymorphism (exon 2, C to T exchange leading to ala-->val substitution) of the gene encoding catD (CTSD) was previously associated with AD, in that the T allele increased the risk for AD. To investigate whether the T allele is associated with disease-related traits, we measured the concentration of the amyloid beta-peptide 1-42 (Abeta(42)) and 1-40 (Abeta(40)) in patients and control subjects. The T allele of the CTSD genotype was associated with a 50% decrease in Abeta(42) levels in the cerebrospinal fluid. Thus, we demonstrate a significant impact of the CTSD genotype on Abeta(42) levels in the cerebrospinal fluid of AD patients and underpin the importance of the validation of susceptibility genes by examining their potential pathophysiological relevance."
+  }
+]
