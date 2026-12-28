@@ -1,0 +1,9 @@
+PubMed Database Attribution & License Notice
+Recorded: 2026-12-23
+
+Data retrieved via NCBI PubMed E-utilities (pubmed-database skill).
+Users must review the NCBI/PubMed terms of use and disclaimer:
+- https://pubmed.ncbi.nlm.nih.gov/disclaimer/
+- https://www.ncbi.nlm.nih.gov/home/about/policies/
+
+Always check the individual license of every retrieved paper before reuse or redistribution.

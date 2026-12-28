@@ -1,0 +1,87 @@
+# MecCog H1 Validator Log
+Date: 2026-12-23
+Stage: Stage 3 — Batch 1 (4 papers: P1=29946028, P2=40845853, P3=32517777, P4=41103078; 12 findings)
+File: h1-submission.xlsx
+Validator: official/validate_submission.py
+
+--- Standard run (exit code 1) ---
+
+==================================================================
+SUBMISSION NOT VALID — 5 thing(s) to fix, 0 suggestion(s)
+==================================================================
+
+MUST FIX (the submission will be rejected until these are corrected):
+  • [row 1, column B] Method sheet: the team name is missing.
+  • [row 2, column B] Method sheet: the team leader is missing. Name the person the organizers should contact about this submission. A team of one names themselves.
+  • [row 3, column B] Method sheet: the team leader's email is missing. It is how the organizers reach the team about this submission.
+  • [row 4, column B] Method sheet: the method URL is missing. Every submission must point to a public repository or archive holding a README that describes how it was produced.
+  • [row 7, column B] Method sheet: give the model and its exact version, or 'none' if no model was used. List one per agent where several were involved. An alias such as 'the latest version' is not a version, because it moves.
+
+--- Strict run (--strict, exit code 1) ---
+
+==================================================================
+SUBMISSION NOT VALID — 5 thing(s) to fix, 0 suggestion(s)
+==================================================================
+
+MUST FIX (the submission will be rejected until these are corrected):
+  • [row 1, column B] Method sheet: the team name is missing.
+  • [row 2, column B] Method sheet: the team leader is missing. Name the person the organizers should contact about this submission. A team of one names themselves.
+  • [row 3, column B] Method sheet: the team leader's email is missing. It is how the organizers reach the team about this submission.
+  • [row 4, column B] Method sheet: the method URL is missing. Every submission must point to a public repository or archive holding a README that describes how it was produced.
+  • [row 7, column B] Method sheet: give the model and its exact version, or 'none' if no model was used. List one per agent where several were involved. An alias such as 'the latest version' is not a version, because it moves.
+
+================================================================================
+Date: 2026-12-23
+Stage: Stage 3 — Batch 2 COMPLETE (11 papers: P1-P11; 28 findings; 37777962 excluded after human browser verification)
+File: h1-submission.xlsx
+Validator: official/validate_submission.py
+
+--- Standard run (exit code 1) ---
+
+==================================================================
+SUBMISSION NOT VALID — 5 thing(s) to fix, 0 suggestion(s)
+==================================================================
+
+MUST FIX (the submission will be rejected until these are corrected):
+  • [row 1, column B] Method sheet: the team name is missing.
+  • [row 2, column B] Method sheet: the team leader is missing. Name the person the organizers should contact about this submission. A team of one names themselves.
+  • [row 3, column B] Method sheet: the team leader's email is missing. It is how the organizers reach the team about this submission.
+  • [row 4, column B] Method sheet: the method URL is missing. Every submission must point to a public repository or archive holding a README that describes how it was produced.
+  • [row 7, column B] Method sheet: give the model and its exact version, or 'none' if no model was used. List one per agent where several were involved. An alias such as 'the latest version' is not a version, because it moves.
+
+--- Strict run (--strict, exit code 1) ---
+
+==================================================================
+SUBMISSION NOT VALID — 5 thing(s) to fix, 0 suggestion(s)
+==================================================================
+
+MUST FIX (the submission will be rejected until these are corrected):
+  • [row 1, column B] Method sheet: the team name is missing.
+  • [row 2, column B] Method sheet: the team leader is missing. Name the person the organizers should contact about this submission. A team of one names themselves.
+  • [row 3, column B] Method sheet: the team leader's email is missing. It is how the organizers reach the team about this submission.
+  • [row 4, column B] Method sheet: the method URL is missing. Every submission must point to a public repository or archive holding a README that describes how it was produced.
+  • [row 7, column B] Method sheet: give the model and its exact version, or 'none' if no model was used. List one per agent where several were involved. An alias such as 'the latest version' is not a version, because it moves.
+
+================================================================================
+Date: 2026-12-28
+Stage: Stage 5 — Final Audit & Method Sheet Update (Team, Team leader, Team leader email, Who did the work, 2026-12-28 Model populated; Method URL & Commit SHA pending public repo publication)
+File: h1-submission.xlsx
+Validator: official/validate_submission.py
+
+--- Standard run (exit code 1) ---
+
+==================================================================
+SUBMISSION NOT VALID — 1 thing(s) to fix, 0 suggestion(s)
+==================================================================
+
+MUST FIX (the submission will be rejected until these are corrected):
+  • [row 4, column B] Method sheet: the method URL is missing. Every submission must point to a public repository or archive holding a README that describes how it was produced.
+
+--- Strict run (--strict, exit code 1) ---
+
+==================================================================
+SUBMISSION NOT VALID — 1 thing(s) to fix, 0 suggestion(s)
+==================================================================
+
+MUST FIX (the submission will be rejected until these are corrected):
+  • [row 4, column B] Method sheet: the method URL is missing. Every submission must point to a public repository or archive holding a README that describes how it was produced.

@@ -1,0 +1,12 @@
+# OS and Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# Keep the submission workbook out of public git commits by default:
+# 1. Its Method sheet contains Team leader email (PII) required for portal upload
+#    (MecCog organizers strip leader/email with strip_contact.py before publishing Entries).
+# 2. Its Method sheet must record the public repository's HEAD Commit SHA, which cannot
+#    be embedded inside the same commit without changing that commit's SHA.
+h1-submission.xlsx

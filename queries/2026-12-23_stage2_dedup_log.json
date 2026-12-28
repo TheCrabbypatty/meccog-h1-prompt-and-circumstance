@@ -1,0 +1,141 @@
+{
+  "date_run": "2026-12-23",
+  "stage1_baseline_pmids": 51,
+  "stage2_raw_counts": {
+    "Q4": 192,
+    "Q5": 2,
+    "Q6": 4,
+    "Q7": 73,
+    "Q8": 2,
+    "Q9": 4,
+    "Q10": 20,
+    "PubMed_CitedIn_29946028": 119,
+    "EuropePMC_CitedIn_29946028": 166,
+    "EuropePMC_iPSC_AstroMicro_pH_2019_2026": 351,
+    "EuropePMC_Preprints_2019_2026": 14,
+    "EuropePMC_Direct_pH_Probes_2018_2026": 78
+  },
+  "stage2_total_raw_hits": 1025,
+  "stage2_new_unique_candidates": 708,
+  "stage2_new_unique_pmids": 676,
+  "stage2_new_unique_non_pmid_records": 32,
+  "preprint_to_published_duplicates_removed": {
+    "PMID:37873080": "Preprint duplicate of published PMID:41103078 (Krogsaeter et al. 2025 Autophagy)",
+    "10.1101/2025.03.05.641722": "Preprint duplicate of published PMID:41338186 (Neuron 2026)",
+    "10.1101/2025.08.19.669163": "Preprint duplicate of published PMID:42749735 (2026)",
+    "10.1101/2021.05.26.445731": "Preprint duplicate of published PMID:37350319 (2023)"
+  },
+  "duplicate_events_logged_count": 21,
+  "duplicate_events_sample": [
+    {
+      "key": "PPR:PPR752724",
+      "reason": "title_already_in_pmids",
+      "title": "Multi-omics analyses of early-onset familial Alzheimer\u2019s disease and Sanfilippo syndrome zebrafish models reveal commonalities in disease mechanisms"
+    },
+    {
+      "key": "PPR:PPR734806",
+      "reason": "title_already_in_pmids",
+      "title": "Lysosomal proteomics reveals mechanisms of neuronal apoE4-associated lysosomal dysfunction"
+    },
+    {
+      "key": "PPR:PPR554983",
+      "reason": "title_already_in_pmids",
+      "title": "Biological fractionation of lithium isotopes by cellular Na  +  /H  +  exchangers unravels fundamental transport mechanisms"
+    },
+    {
+      "key": "PPR:PPR474090",
+      "reason": "title_already_in_pmids",
+      "title": "Slc9a6 mutation causes Purkinje cell loss and ataxia in the  shaker  rat"
+    },
+    {
+      "key": "PPR:PPR404741",
+      "reason": "title_already_in_pmids",
+      "title": "The Endosomal pH Regulator NHE9 is a Driver of Stemness in Glioblastoma"
+    },
+    {
+      "key": "PPR:PPR371523",
+      "reason": "title_already_in_pmids",
+      "title": "APOE2, E3 and E4 differentially modulate cellular homeostasis, cholesterol metabolism and inflammatory response in isogenic iPSC-derived astrocytes"
+    },
+    {
+      "key": "10.21203/rs.3.rs-1420006/v2",
+      "reason": "title_already_in_pmids",
+      "title": "Heterozygous expression of the Alzheimer\u2019s disease protective PLC\u03b32 P522R variant enhances A\u03b2 clearance while preserving synapses."
+    },
+    {
+      "id": "PMID:40845853",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "already_in_stage1"
+    },
+    {
+      "id": "PMID:35510513",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "already_in_stage1"
+    },
+    {
+      "id": "PMID:35351864",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "already_in_stage1"
+    },
+    {
+      "id": "PMID:34982109",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "already_in_stage1"
+    },
+    {
+      "id": "10.1101/2021.05.26.445731",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "title_duplicate",
+      "title": "APOE4 expression confers a mild, persistent reduction in neurovascular function in the visual cortex and hippocampus of awake mice"
+    },
+    {
+      "id": "PMID:34617884",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "already_in_stage1"
+    },
+    {
+      "id": "PMID:30375977",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "already_in_stage1"
+    },
+    {
+      "id": "PMC13571143",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "title_duplicate",
+      "title": "From HIV to SARS-CoV-2 associated neurological disorder (\u201cHAND\u201d to \u201cSAND\u201d): Viral infection as a \u201ctime-bomb\u201c for the aging brain"
+    },
+    {
+      "id": "PMC10236260",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "title_duplicate",
+      "title": "The International BNA 2023 Festival of Neuroscience"
+    },
+    {
+      "id": "PMC12038215",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "title_duplicate",
+      "title": "The International BNA 2025 Festival of Neuroscience"
+    },
+    {
+      "id": "PMC11245638",
+      "source": "EuropePMC_Direct_pH_Probes_2018_2026",
+      "reason": "title_duplicate",
+      "title": "ISEV2024 Abstract Book"
+    },
+    {
+      "id": "PMID:37873080",
+      "reason": "Preprint duplicate of published PMID:41103078 (Krogsaeter et al. 2025 Autophagy)",
+      "title": "Lysosomal proteomics reveals mechanisms of neuronal apoE4-associated lysosomal dysfunction."
+    },
+    {
+      "id": "10.1101/2025.03.05.641722",
+      "reason": "Preprint duplicate of published PMID:41338186 (Neuron 2026)",
+      "title": "Protective ApoE variants support neuronal function by extracting peroxidated lipids"
+    },
+    {
+      "id": "10.1101/2025.08.19.669163",
+      "reason": "Preprint duplicate of published PMID:42749735 (2026)",
+      "title": "APOE  genotypes differentially remodel the astrocytic lipid droplet-associated proteome to shape lipid droplet dynamics"
+    }
+  ]
+}

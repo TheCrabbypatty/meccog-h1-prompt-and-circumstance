@@ -1,0 +1,125 @@
+{
+  "date_run": "2026-12-23",
+  "source": "PubMed (NCBI E-utilities)",
+  "raw_counts": {
+    "Q1": 49,
+    "Q2": 7,
+    "Q3": 6,
+    "total_raw": 62
+  },
+  "unique_pmids_after_pmid_dedup": 51,
+  "pmid_duplicate_hits_removed": 11,
+  "duplicate_pmids_detail": [
+    {
+      "pmid": "34617884",
+      "duplicate_in_query": "Q2",
+      "query_rank": 1,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "32737755",
+      "duplicate_in_query": "Q2",
+      "query_rank": 2,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "29567836",
+      "duplicate_in_query": "Q2",
+      "query_rank": 3,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "29946028",
+      "duplicate_in_query": "Q2",
+      "query_rank": 4,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "43132032",
+      "duplicate_in_query": "Q2",
+      "query_rank": 5,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "30375977",
+      "duplicate_in_query": "Q2",
+      "query_rank": 6,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "42831701",
+      "duplicate_in_query": "Q2",
+      "query_rank": 7,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "32737755",
+      "duplicate_in_query": "Q3",
+      "query_rank": 1,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "29567836",
+      "duplicate_in_query": "Q3",
+      "query_rank": 2,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "29946028",
+      "duplicate_in_query": "Q3",
+      "query_rank": 3,
+      "first_seen_in": "Q1"
+    },
+    {
+      "pmid": "43132032",
+      "duplicate_in_query": "Q3",
+      "query_rank": 6,
+      "first_seen_in": "Q1"
+    }
+  ],
+  "multi_query_pmids": {
+    "32737755": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "29567836": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "34617884": [
+      "Q1",
+      "Q2"
+    ],
+    "42831701": [
+      "Q1",
+      "Q2"
+    ],
+    "30375977": [
+      "Q1",
+      "Q2"
+    ],
+    "29946028": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "43132032": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ]
+  },
+  "doi_duplicates_among_unique_pmids": [],
+  "normalized_title_duplicates_among_unique_pmids": [],
+  "starting_reference_overlap": {
+    "pmid": "29946028",
+    "matched_queries": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "note": "Merged into existing starting reference row in screening-log.csv to avoid duplication"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "stage": "Stage 3 Quick Forward Citation Chase",
+  "seed_pmids": [
+    "32517777",
+    "35031484",
+    "34617884"
+  ],
+  "raw_hit_counts": {
+    "PubMed_CitedIn_32517777": 42,
+    "EuropePMC_CitedIn_32517777": 53,
+    "PubMed_CitedIn_35031484": 54,
+    "EuropePMC_CitedIn_35031484": 68,
+    "PubMed_CitedIn_34617884": 29,
+    "EuropePMC_CitedIn_34617884": 41
+  },
+  "new_unique_pmids_added": 107,
+  "new_unique_non_pmid_added": 11,
+  "non_pmid_duplicates_removed": [
+    {
+      "key": "PPR:PPR666852",
+      "title": "Higher Neuronal Facilitation and Potentiation with APOE4 Suppressed by Angiotensin II",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR1278070",
+      "title": "Reduced LACTB expression in myeloid cells is associated with elevated succinylcarnitine and reduced Alzheimer\u2019s disease risk",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR1256199",
+      "title": "APOE4 Drives Uniquely Dysfunctional Human Microglial States in Alzheimer\u2019s Disease",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR1100819",
+      "title": "Integrated Stress Response Signatures Drive Monocyte Dysfunction in GBA1 - and LRRK2 -Linked Parkinson\u2019s Disease",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR1023885",
+      "title": "Youth-associated protein TIMP2 alters microglial state and function in the context of aging",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR860501",
+      "title": "LRRK2 G2019S variant is associated with transcriptional changes in Parkinson\u2019s disease human myeloid cells under proinflammatory environment",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR1117800",
+      "title": "APOE4\u2013A\u03b2 synergy drives brain network dysfunction and neuronal lysosomal-ER proteostasis dysregulation a preclinical Alzheimer\u2019s disease model",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR1059185",
+      "title": "CD33 and clusterin interact biophysically and genetically to modulate Alzheimer risk",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    },
+    {
+      "key": "PPR:PPR864820",
+      "title": "Interaction of sortilin with apolipoprotein E3 enables neurons to use long-chain fatty acids as alternative metabolic fuel",
+      "reason": "Duplicate of published PMID 41292846 / existing record"
+    }
+  ],
+  "total_new_unique_records": 118,
+  "new_direct_pH_includes": 0,
+  "full_text_checked_from_chase": [
+    "41292846 (PMC12642224) -> excluded, zero direct pH measurements"
+  ],
+  "decision_counts_after_stage3": {
+    "include": 11,
+    "exclude": 865,
+    "unsure": 1
+  },
+  "total_screening_log_rows": 877
+}

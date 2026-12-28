@@ -1,0 +1,5 @@
+Europe PMC Literature Search Attribution & License Notice
+Recorded: 2026-12-23
+
+Data retrieved via Europe PMC REST API (literature-search-europepmc skill).
+Users must review the terms at https://europepmc.org/ and always check the individual license of every retrieved paper for any reuse restrictions.
